@@ -1,0 +1,197 @@
+{
+  "10": {
+    "label": "Attack Power",
+    "en": "Different damage bonuses multiply rather than add. For example, +20% Attack Power and +20% Undead Damage give ×1.44 (+44%), not +40%. A ×3 hit zone then brings that to ×4.32; a successful critical adds its own multiplier.\n\nThese are separate damage modifiers, not extra critical rolls. Armor and the target's state still affect the final damage. Fixed-damage effects, such as the mythic bow's arrow explosion, do not gain this bonus.",
+    "ru": "Разные бонусы урона перемножаются, а не складываются. Например, «Сила атаки» +20% и «Урон по нежити» +20% дают ×1,44 (+44%), не +40%. Зона попадания ×3 повышает результат до ×4,32; сработавший крит добавляет свой множитель.\n\nЭто отдельные бонусы урона, не дополнительные проверки крита. Броня и состояние цели по-прежнему влияют на итог. Эффекты с фиксированным уроном, например взрыв стрелы мифического лука, этот бонус не получают."
+  },
+  "11": {
+    "label": "Criticals",
+    "en": "A critical does not require a headshot. A Skeleton Archer's unarmored head gives ×3 damage from the hit zone alone. A ×3 critical multiplies that to ×9 before other modifiers. Armor and the target's state can change the final result.\n\nWeapon and EXO criticals can trigger together; their multipliers also multiply. Normal arrows and bolts check for a weapon critical before an element or Slowing, so these effects are not rolled independently. This weapon perk does not affect staff spells.",
+    "ru": "Крит не требует попадания в голову. Голова скелета-лучника без брони даёт ×3 за саму зону попадания. Крит ×3 дополнительно умножает этот урон: вместе получается ×9 до остальных поправок. Броня и состояние цели могут изменить итог.\n\nКриты оружия и EXO могут сработать вместе; их множители тоже перемножаются. У обычных стрел и болтов оружейный крит проверяется раньше стихии и «Замедления», поэтому эти эффекты не разыгрываются независимо. На заклинания посохов этот оружейный перк не действует."
+  },
+  "20": {
+    "label": "Undead Damage",
+    "en": "Uses the enemy's family, not its appearance: a Skeleton Mage counts as a sorcerer, not undead. Multiplies with Attack Power, criticals, hit zones and any matching Elemental or Elite Damage bonus.\n\nFor example, +20% Undead Damage and +20% Attack Power give ×1.44 (+44%), not +40%. A ×3 hit zone applies as another multiplier. Works with melee hits, thrown weapons and bow arrows, but not direct hits from crossbow bolts or staff projectiles.",
+    "ru": "Учитывается семейство врага, не его внешний вид: скелет-маг относится к колдунам, а не к нежити. Бонус перемножается с «Силой атаки», критом, зоной попадания и подходящим бонусом по элементалям или элитным врагам.\n\nНапример, «Урон по нежити» +20% и «Сила атаки» +20% дают ×1,44 (+44%), не +40%. Зона ×3 применяется ещё одним множителем. Действует на удары и броски оружия, а также стрелы лука, но не на прямые попадания арбалетных болтов и снарядов посоха."
+  },
+  "21": {
+    "label": "Monster Damage",
+    "en": "Monsters are a specific enemy family, not all enemies. Imps, golems and giant scorpions belong to it. The bonus multiplies with Attack Power, criticals, hit zones and any matching Elemental or Elite Damage bonus.\n\nFor example, +20% Monster Damage and +20% Attack Power give ×1.44 (+44%), not +40%. With a ×2 hit zone, that becomes ×2.88. The target's defenses still apply. Direct hits from crossbow bolts or staff projectiles do not receive this bonus.",
+    "ru": "Монстры — отдельное семейство врагов, не все противники. К нему относятся импы, големы и гигантские скорпионы. Бонус перемножается с «Силой атаки», критом, зоной попадания и подходящим бонусом по элементалям или элитным врагам.\n\nНапример, «Урон по монстрам» +20% и «Сила атаки» +20% дают ×1,44 (+44%), не +40%. С зоной попадания ×2 получается ×2,88. Защита цели по-прежнему учитывается. На прямые попадания арбалетных болтов и снарядов посоха этот бонус не действует."
+  },
+  "22": {
+    "label": "Critter Damage",
+    "en": "Uses the enemy's family, not just its size. Spiders, bats and blobs are Critters; giant scorpions and slime cubes are Monsters. On hits that scale with weapon damage, this bonus multiplies with Attack Power, criticals and hit zones.\n\nFor example, +20% Critter Damage and +20% Attack Power give ×1.44 (+44%), not +40%. Some enemies use special damage rules instead of normal weapon scaling. Direct hits from crossbow bolts or staff projectiles do not receive this bonus.",
+    "ru": "Учитывается семейство врага, не только размер. Пауки, летучие мыши и слизни — зверьки; гигантские скорпионы и кубы слизи — монстры. Если попадание учитывает урон оружия, бонус перемножается с «Силой атаки», критом и зоной попадания.\n\nНапример, «Урон по зверькам» +20% и «Сила атаки» +20% дают ×1,44 (+44%), не +40%. У некоторых врагов вместо обычного расчёта действуют особые правила урона. На прямые попадания арбалетных болтов и снарядов посоха этот бонус не действует."
+  },
+  "23": {
+    "label": "Sorcerer Damage",
+    "en": "Increases damage against the Sorcerer family; it does not add magic damage. Skeleton Mages qualify, but ranged imps do not. Multiplies with Attack Power, criticals, hit zones and any matching Elemental or Elite Damage bonus.\n\nFor example, +20% Sorcerer Damage and +20% Attack Power give ×1.44 (+44%), not +40%. A ×3 hit zone applies separately. Direct hits from crossbow bolts or staff projectiles do not receive this bonus.",
+    "ru": "Повышает урон по семейству колдунов, а не добавляет магический урон. Скелеты-маги подходят, импы-стрелки — нет. Бонус перемножается с «Силой атаки», критом, зоной попадания и подходящим бонусом по элементалям или элитным врагам.\n\nНапример, «Урон по колдунам» +20% и «Сила атаки» +20% дают ×1,44 (+44%), не +40%. Зона попадания ×3 применяется отдельно. На прямые попадания арбалетных болтов и снарядов посоха этот бонус не действует."
+  },
+  "24": {
+    "label": "Elemental Damage",
+    "en": "Applies against fire, ice and poison enemy variants; it does not add elemental damage to your weapon. Multiplies with other applicable bonuses, such as Undead Damage, criticals and hit zones.\n\nFor example, +20% Elemental Damage and +20% Undead Damage against a fire skeleton give ×1.44 (+44%), not +40%. A ×3 hit zone applies as another multiplier. Gold variants do not qualify. Direct hits from crossbow bolts or staff projectiles do not receive these bonuses.",
+    "ru": "Повышает урон по огненным, ледяным и ядовитым вариантам врагов, а не добавляет оружию стихийный урон. Перемножается с другими действующими бонусами, например «Уроном по нежити», критом и зоной попадания.\n\nПо огненному скелету «Урон по элементалям» +20% и «Урон по нежити» +20% дают ×1,44 (+44%), не +40%. Зона ×3 применяется ещё одним множителем. Золотые варианты не подходят. На прямые попадания арбалетных болтов и снарядов посоха эти бонусы не действуют."
+  },
+  "25": {
+    "label": "Elite Damage",
+    "en": "Applies to the enemy's current Elite or Legendary variant, not simply to anything with a boss name or health bar. Gold variants do not qualify. Multiplies with family bonuses, Attack Power, criticals and hit zones.\n\nFor example, +20% Elite Damage and +20% Undead Damage against an eligible skeleton give ×1.44 (+44%), not +40%. The hit-zone multiplier applies separately. Direct hits from crossbow bolts or staff projectiles do not receive these bonuses.",
+    "ru": "Действует по элитным и легендарным вариантам врагов, а не по любому противнику с именем или полосой здоровья босса. Золотые варианты не подходят. Перемножается с бонусами по семейству, «Силой атаки», критом и зоной попадания.\n\nНапример, по элитному скелету «Урон по элитным врагам» +20% и «Урон по нежити» +20% дают ×1,44 (+44%), не +40%. Множитель зоны применяется отдельно. На прямые попадания арбалетных болтов и снарядов посоха эти бонусы не действуют."
+  },
+  "40": {
+    "label": "Vampire",
+    "en": "The base heal is a fixed 3 health points per proc: 25% of the normal player maximum of 12 health points, not a share of damage dealt. A stronger hit or a critical does not increase it, and you do not need to kill the target.\n\nOverheal raises the health ceiling, not the amount restored. EXO Heal does not boost it; Half Power Potions reduces the heal despite its name. The sword's separate mythic projectile does not trigger this effect.",
+    "ru": "Базовое лечение при срабатывании — 3 ед. здоровья: 25% обычного максимума игрока в 12 ед., а не доля нанесённого урона. Сильный удар или крит не увеличивает эту порцию; убивать цель не нужно.\n\n«Сверхисцеление» повышает предел здоровья, не количество лечения. EXO «Исцеление» его не усиливает, а правило «Зелья вдвое слабее», вопреки своему названию, уменьшает. Отдельный снаряд мифического меча этот эффект не запускает."
+  },
+  "41": {
+    "label": "Throwable",
+    "en": "Adds aim assistance to sword throws. You can still throw a sword without this perk. The assistance chooses an eligible target and adjusts the launch trajectory; it does not keep steering the sword in flight or guarantee a hit.\n\nThe perk itself adds no damage. A successfully assisted throw can activate other throw bonuses, but simply dropping the sword does not count as an assisted throw.",
+    "ru": "Добавляет помощь в наведении при броске меча. Физически бросить меч можно и без перка. Помощь выбирает подходящую цель и корректирует начальную траекторию, но не направляет меч весь полёт и не гарантирует попадание.\n\nСам перк не повышает урон. Бросок с успешно сработавшей помощью может получить другие бонусы метания; просто выпустить меч из руки недостаточно."
+  },
+  "42": {
+    "label": "Stab Damage",
+    "en": "Despite the name, boosts ordinary slashes as well as stabs. The +50% damage bonus (×1.5) is the same at every tier. It multiplies with Attack Power, criticals and hit zones: ×1.5 with a ×3 zone gives ×4.5.\n\nEXO Pierce is a different effect and does require a registered stab while holding the weapon. The weapon's own stab multiplier also applies separately. The sword's mythic projectile does not receive this perk's bonus.",
+    "ru": "Вопреки названию, усиливает не только уколы, но и обычные рубящие удары. Бонус +50% к урону (×1,5) одинаков на всех тирах. Он перемножается с «Силой атаки», критом и зоной попадания: ×1,5 и зона ×3 дают ×4,5.\n\nEXO «Укол» — другой эффект: ему действительно нужен засчитанный игрой укол оружием в руке. Собственный множитель укола оружия тоже применяется отдельно. Снаряд мифического меча этот бонус не получает."
+  },
+  "50": {
+    "label": "Throw Distance",
+    "en": "Extends the distance at which the axe's throw assist can find a target, not its flight speed. The bonus multiplies with EXO Distance: +20% from the weapon and +50% from EXO give ×1.8 search range (+80%), not +70%.\n\nThe target must still be in a suitable direction, with a valid throwing trajectory. A longer search range does not guarantee a hit farther away. The assist adjusts the throw at launch; it does not keep steering the axe in flight.",
+    "ru": "Помогает выбрать цель для броска топора на большем расстоянии, но не ускоряет полёт. Бонус перемножается с EXO «Дальность метания»: +20% от оружия и +50% от EXO дают ×1,8 к дальности поиска цели (+80%), не +70%.\n\nЦель должна находиться в подходящем направлении, а траектория — позволять бросок. Более дальний поиск не гарантирует более дальнего попадания. Помощь корректирует бросок в момент выпуска, а не направляет топор весь полёт."
+  },
+  "51": {
+    "label": "Throw Damage",
+    "en": "Only applies while the axe is in its assisted-throw state, not whenever it is airborne. That state normally lasts up to 3 s and ends when you pick the axe up or after it finishes stabbing a target.\n\nMultiplies with other applicable damage bonuses. For example, +20% Throw Damage and +100% EXO Might give ×2.4 (+140%), not +120%; the hit-zone multiplier applies separately. The mythic axe's spin uses its own damage calculation, not another application of Throw Damage on every tick.",
+    "ru": "Работает только при броске топора с успешно сработавшей помощью наведения, а не при любом полёте. Обычно бонус действует до 3 с и прекращается при захвате топора или после обработки попадания с втыканием.\n\nПеремножается с другими действующими бонусами урона. Например, «Урон при метании» +20% и EXO «Мощь» +100% дают ×2,4 (+140%), не +120%; множитель зоны применяется отдельно. Вращение мифического топора рассчитывается по своим правилам, а не заново получает этот бонус на каждом тике."
+  },
+  "52": {
+    "label": "Explosions",
+    "en": "Can trigger when you strike with the axe in your hand, not just when you throw it. On a normal hit without a stab, the explosion replaces direct damage: ×2 does not mean the original hit plus another 200%.\n\nFire and this perk can amplify the same explosion. For example, 50 calculated damage becomes 100 damage with either ×2 factor, or 200 damage with both (×4). These are values before the target's defenses and reactions, not guaranteed health loss.\n\nAn ordinary proc requires an accepted enemy hit; striking the ground alone does not trigger this perk. A mythic ability uses its own rules.",
+    "ru": "Может сработать при ударе топором из руки, не только при броске. При обычном ударе без укола взрыв заменяет прямой урон: ×2 не означает исходный удар плюс ещё 200%.\n\nОгонь и этот перк могут усилить один и тот же взрыв. Например, расчётные 50 ед. урона превращаются в 100 ед. от одного множителя ×2 или в 200 ед. от обоих (×4). Это значения до учёта защиты и реакций цели, а не гарантированная потеря здоровья.\n\nОбычному срабатыванию нужно засчитанное попадание по врагу; один удар по земле этот перк не включает. Мифическая способность использует собственные правила."
+  },
+  "60": {
+    "label": "Throw Distance",
+    "en": "Extends the distance at which the hammer's throw assist can find a target, not its flight speed. The bonus multiplies with EXO Distance: +20% from the weapon and +50% from EXO give ×1.8 search range (+80%), not +70%.\n\nThis lets the assist consider more distant targets; it does not guarantee that the hammer will reach them. Direction, target movement and the throwing trajectory still matter. Damage bonuses are calculated separately from this range bonus.",
+    "ru": "Помогает выбрать цель для броска молота на большем расстоянии, но не ускоряет полёт. Бонус перемножается с EXO «Дальность метания»: +20% от оружия и +50% от EXO дают ×1,8 к дальности поиска цели (+80%), не +70%.\n\nПомощь сможет выбирать более далёкие цели, но молот не обязательно до них долетит. Всё ещё важны направление, движение цели и траектория броска. Бонусы урона рассчитываются отдельно от бонуса дальности."
+  },
+  "61": {
+    "label": "Slowing",
+    "en": "If the Slow roll succeeds and its initial target gate allows it, that hit skips Area Damage even if the target's final Slow reaction fails. Earlier intrinsic Fire is preserved. These effects are not independent rolls.\n\nSome enemies cannot be slowed; Slow does not stop every attack, and reapplying it does not extend the same effect. It is control, not an extra critical or hit-zone damage multiplier.",
+    "ru": "Если проверка замедления успешна и цель проходит первоначальный допуск, «Урон по области» пропускается, даже если окончательная реакция замедления не состоится. Ранее сработавший собственный огонь сохраняется. Эти эффекты проверяются не независимо.\n\nНекоторых врагов замедлить нельзя; замедление не останавливает все атаки, а повторное наложение не продлевает тот же эффект. Это контроль, не дополнительный множитель крита или зоны попадания."
+  },
+  "62": {
+    "label": "Area Damage",
+    "en": "Does not require throwing the hammer. If the Slow roll succeeds and the initial target gate allows it, that hit skips Area Damage even if the final Slow reaction fails.\n\nOn a normal hit without a stab, the explosion replaces direct damage rather than adding another 200%. Fire and Area Damage can amplify one shared blast: 50 calculated damage becomes 100 damage with one ×2 factor or 200 damage with both (×4), not two separate explosions. The target's defenses still affect the final damage.\n\nAn ordinary proc requires an accepted enemy hit; striking the ground alone does not trigger this perk. A mythic ability uses its own rules.",
+    "ru": "Не требует броска молота. При успехе проверки замедления и первоначальном допуске цели «Урон по области» пропускается, даже если окончательная реакция замедления не состоится.\n\nПри обычном ударе без укола взрыв заменяет прямой урон, а не добавляет ещё 200%. Огонь и перк могут усилить один общий взрыв: расчётные 50 ед. урона превращаются в 100 ед. от одного множителя ×2 или в 200 ед. от обоих (×4), не в два отдельных взрыва. Защита цели по-прежнему влияет на итоговый урон.\n\nОбычному срабатыванию нужно засчитанное попадание по врагу; один удар по земле этот перк не включает. Мифическая способность использует собственные правила."
+  },
+  "70": {
+    "label": "Throw Distance",
+    "en": "Extends the distance at which the dagger's throw assist can find a target, not its flight speed. The bonus multiplies with EXO Distance: +20% from the weapon and +50% from EXO give ×1.8 search range (+80%), not +70%.\n\nA suitable target and trajectory are still required; the bonus does not guarantee a hit. For the mythic dagger, this range also affects target selection for the ghost daggers, but does not directly increase their damage.",
+    "ru": "Помогает выбрать цель для броска кинжала на большем расстоянии, но не ускоряет полёт. Бонус перемножается с EXO «Дальность метания»: +20% от оружия и +50% от EXO дают ×1,8 к дальности поиска цели (+80%), не +70%.\n\nВсё ещё нужны подходящая цель и траектория; бонус не гарантирует попадание. У мифического кинжала эта дальность влияет и на выбор целей для призрачных кинжалов, но не повышает их урон напрямую."
+  },
+  "71": {
+    "label": "Vampire",
+    "en": "The base heal is 3 HP per proc, not a fraction of damage dealt. Criticals and Overheal do not increase that amount; Half Power Potions reduces it.\n\nThe intrinsic element is checked first. When Vampire succeeds and the hit allows healing, it skips only the later Poison perk check, even at full HP. Earlier intrinsic Poison, Fire or a Freeze request remains. The mythic ability's ghost daggers do not trigger this heal.",
+    "ru": "Базовое лечение — 3 HP за срабатывание, не доля нанесённого урона. Криты и «Сверхисцеление» не увеличивают эту порцию; «Зелья вдвое слабее» её уменьшают.\n\nСобственная стихия проверяется раньше. При успехе вампиризма и допуске лечения пропускается только поздняя проверка перка «Яд», даже при полном HP. Ранее сработавший собственный яд, огонь или запрос заморозки сохраняются. Призрачные кинжалы мифической способности это лечение не запускают."
+  },
+  "72": {
+    "label": "Poison",
+    "en": "Intrinsic Poison and this perk are separate checks. Vampire can skip only the later perk check, not earlier intrinsic Poison; full HP does not prevent that skip. Two Poison successes assign the same hit type, not a second hit or double damage.\n\nOnly undead and sorcerer families qualify at the source. Ordinary enemy poison causes a stun rather than universal damage over time. Many susceptible targets use a 10 s base stun on the enemy's timer; a later accepted hit can end it, and another Poison hit normally does not refresh it. Toxin Amplifier requires a stun that already existed before the hit; Freeze alone does not qualify.",
+    "ru": "Собственный яд и этот перк проверяются отдельно. Вампиризм может пропустить только позднюю проверку перка, не уже сработавший собственный яд; полное HP пропуску не мешает. Два успеха назначают один тип попадания, не второй удар или двойной урон.\n\nУ источника подходят только семейства нежити и колдунов. Обычный яд оглушает, а не наносит универсальный периодический урон. У многих восприимчивых целей базовый срок — 10 с по таймеру врага; следующее засчитанное попадание может снять оглушение, а новое ядовитое обычно не обновляет его. «Усилению токсинов» нужно оглушение до удара; одной заморозки недостаточно."
+  },
+  "80": {
+    "label": "Shot Distance",
+    "en": "Increases the arrow's launch speed, not its base damage. Multiplies with EXO Farshot: +20% from the weapon and +50% from EXO give a combined launch-speed multiplier of ×1.8 (+80%), not +70%. Your own movement is added separately.\n\nThis does not guarantee +80% flight distance. Draw strength, gravity and collisions still affect the shot. Criticals and hit-zone bonuses affect damage when the arrow hits, not this speed bonus.",
+    "ru": "Повышает скорость выпуска стрелы, а не её базовый урон. Перемножается с EXO «Дальний выстрел»: +20% от оружия и +50% от EXO дают общий множитель скорости ×1,8 (+80%), не +70%. Движение самого игрока учитывается отдельно.\n\nЭто не гарантирует +80% дальности полёта. На выстрел всё ещё влияют натяжение, гравитация и столкновения. Криты и бонусы зон меняют урон при попадании, а не этот бонус скорости."
+  },
+  "81": {
+    "label": "Slowing",
+    "en": "An ordinary arrow checks for a weapon critical first, then an element, then Slowing. The first success skips the later checks. A critical does not require a headshot.\n\nFor example, an arrow that has already rolled a critical gets no Slowing roll from this selection. Some enemies cannot be slowed. Reapplying the same Slow does not extend it, and slowing an enemy does not prevent every attack.",
+    "ru": "При подготовке обычной стрелы сначала проверяется оружейный крит, затем стихия, потом «Замедление». Первый успех отменяет последующие проверки. Для крита попадание в голову не требуется.\n\nНапример, если для стрелы уже выпал крит, замедление в этом выборе больше не разыгрывается. Некоторых врагов замедлить нельзя. Повторное наложение того же замедления не продлевает его; сам эффект не запрещает врагу все атаки."
+  },
+  "90": {
+    "label": "Slowing",
+    "en": "An ordinary bolt checks for a weapon critical first, then an element, then Slowing. The first success skips the later checks; these are not three independent procs. The critical does not require a headshot.\n\nFor example, a bolt that has rolled an element gets no Slowing roll from this selection. Some enemies cannot be slowed, and reapplying the same Slow does not extend it. The mythic crossbow's charged special bolts follow different rules.",
+    "ru": "У обычного болта сначала проверяется оружейный крит, затем стихия, потом «Замедление». Первый успех отменяет последующие проверки: это не три независимых срабатывания. Для крита попадание в голову не требуется.\n\nНапример, если болту уже выпала стихия, замедление в этом выборе больше не разыгрывается. Некоторых врагов замедлить нельзя; повторное наложение того же замедления не продлевает его. Заряженные особые болты мифического арбалета работают по другим правилам."
+  },
+  "91": {
+    "label": "Reload: {0} Shots",
+    "en": "More shots per reload reduce the base damage of every bolt: −7.5% with 2 shots, down to −52.5% with 8. For example, 100 base damage becomes 92.5 damage with 2 shots or 47.5 damage with 8, before other modifiers.\n\nEvery bolt gets the same penalty; successive shots do not grow weaker. Attack Power, criticals and hit-zone modifiers are calculated separately. The mythic crossbow has its own capacity and damage rules.",
+    "ru": "Чем больше выстрелов между перезарядками, тем ниже базовый урон каждого болта: −7,5% при 2 выстрелах и −52,5% при 8. Например, 100 ед. базового урона станут 92,5 ед. при 2 выстрелах или 47,5 ед. при 8, до остальных поправок.\n\nВсе болты получают одинаковый штраф: каждый следующий выстрел не становится слабее. «Сила атаки», криты и множители зон рассчитываются отдельно. У мифического арбалета свои правила числа выстрелов и урона."
+  },
+  "100": {
+    "label": "Knockback Distance",
+    "en": "Increases both the shield bash's shove force and its damage. For example, a +20% perk gives ×1.2 to each. EXO Knockback applies another multiplier to the shove, but does not increase the bash's damage by that same amount.\n\nMore force does not guarantee the same increase in travel distance: the enemy's state, resistance and collisions still matter. Damage also depends on the target's defenses and the rules for that hit.",
+    "ru": "Усиливает и толчок щитом, и урон тарана. Например, перк +20% даёт ×1,2 к каждому из них. EXO «Отбрасывание» усиливает толчок ещё одним множителем, но не добавляет такую же прибавку к урону.\n\nБолее сильный толчок не гарантирует такой же прирост дальности отлёта: важны состояние врага, сопротивление и столкновения. Итоговый урон также зависит от защиты цели и правил обработки попадания."
+  },
+  "101": {
+    "label": "Absorb",
+    "en": "Despite the percentages in the description, a valid block has a base heal of 2–5 health points, depending on tier. The normal player maximum is 12 health points: 2 health points restore about 16.7%, and 5 restore about 41.7%. Blocked damage and EXO Heal do not increase the amount.\n\nYou must be below your current maximum. Each shield has its own 1 s healing cooldown. Overheal raises the ceiling, not the heal per block. Half Power Potions reduces this healing too.",
+    "ru": "Вопреки процентам в описании, базовое лечение за засчитанный блок — 2–5 ед. здоровья в зависимости от тира. Обычный максимум игрока — 12 ед.: 2 ед. составляют примерно 16,7%, а 5 ед. — 41,7%. Заблокированный урон и EXO «Исцеление» порцию не увеличивают.\n\nЗдоровье должно быть ниже текущего максимума. У каждого щита своя перезарядка лечения — 1 с. «Сверхисцеление» повышает предел, не лечение за блок. Правило «Зелья вдвое слабее» уменьшает и такое лечение."
+  },
+  "110": {
+    "label": "Knockback Distance",
+    "en": "The normal longsword bash requires both hands. The listed +10% to +70% actually gives only +2.5% to +17.5% shove force. For example, a listed +40% produces +10% force (×1.1), not ×1.4.\n\nEXO Knockback multiplies that force separately. More force does not guarantee the same increase in travel distance: resistance, the enemy's state and collisions still matter. This affects the physical bash, not the mythic geysers.",
+    "ru": "Обычный таран двуручным мечом требует двух рук. Заявленные бонусы от +10% до +70% дают лишь от +2,5% до +17,5% к силе толчка. Например, указанные +40% превращаются в +10% силы (×1,1), не в ×1,4.\n\nEXO «Отбрасывание» усиливает эту силу отдельным множителем. Более сильный толчок не гарантирует такой же прирост дальности отлёта: важны сопротивление, состояние врага и столкновения. Речь о физическом таране, не о мифических гейзерах."
+  },
+  "111": {
+    "label": "Vampire",
+    "en": "Requires a two-handed grip. The base heal is 3 health points per successful proc: 25% of the normal player maximum of 12 health points. You do not need to kill the target, and a stronger hit or critical does not increase the heal.\n\nOverheal raises the health ceiling without increasing this amount. Half Power Potions reduces the heal. The perk does not trigger with a one-handed grip or from the mythic sword's separate geyser ability.",
+    "ru": "Требует двуручного хвата. Базовое лечение при срабатывании — 3 ед. здоровья: 25% обычного максимума игрока в 12 ед. Убивать цель не нужно; сильный удар или крит не увеличивает лечение.\n\n«Сверхисцеление» повышает предел здоровья, не эту порцию. Правило «Зелья вдвое слабее» уменьшает лечение. При одноручном хвате перк не срабатывает; отдельная мифическая способность меча с гейзерами его тоже не запускает."
+  },
+  "112": {
+    "label": "Unblockable",
+    "en": "Requires a fast strike with the sword held in both hands. One-handed strikes and slow contacts do not activate it. A hit blocked by an enemy's weapon can deal damage through the arm's hit zone; it is not treated as a headshot.\n\nArmor, the hit-zone multiplier and special invulnerability still apply. This is neither armor penetration nor a guarantee against every kind of block. The mythic sword's separate geysers do not receive this perk.",
+    "ru": "Нужен быстрый удар мечом, который вы держите двумя руками. Одноручный хват и медленные касания перк не активируют. При обычном блоке оружием урон проходит через зону руки врага, а не считается попаданием в голову.\n\nБроня, множитель зоны и особая неуязвимость по-прежнему учитываются. Это не пробивание брони и не гарантия обхода любого блока. На отдельные гейзеры мифического меча перк не действует."
+  },
+  "113": {
+    "label": "Stab Damage",
+    "en": "Despite the name, boosts ordinary slashes as well as stabs, but only with both hands on the sword. Its +50% bonus (×1.5) multiplies the grip's own ×2 physical damage bonus, giving ×3. A ×3 hit zone then gives ×9 before other modifiers; a critical is a separate event.\n\nThe perk's strength is the same at every tier. A registered stab can also receive the weapon's own stab multiplier and EXO Pierce. These are separate bonuses, not one shared bonus for stabbing.",
+    "ru": "Вопреки названию, усиливает не только уколы, но и обычные рубящие удары — только при двуручном хвате. Бонус +50% (×1,5) перемножается с собственным бонусом хвата ×2: вместе получается ×3. Зона попадания ×3 повышает результат до ×9 перед остальными поправками; крит — отдельное событие.\n\nСила перка одинакова на всех тирах. Засчитанный укол может дополнительно получить собственный множитель укола оружия и EXO «Укол». Это отдельные бонусы, не один общий бонус за укол."
+  },
+  "120": {
+    "label": "LongAxeKnockback",
+    "en": "",
+    "ru": ""
+  },
+  "121": {
+    "label": "LongAxeDistance",
+    "en": "",
+    "ru": ""
+  },
+  "122": {
+    "label": "LongAxeMight",
+    "en": "",
+    "ru": ""
+  },
+  "123": {
+    "label": "LongAxeExplode",
+    "en": "",
+    "ru": ""
+  },
+  "130": {
+    "label": "Throw Distance",
+    "en": "Extends the distance at which the spear's throw assist can find a target, not its flight speed. The bonus multiplies with EXO Distance: +20% from the weapon and +50% from EXO give ×1.8 search range (+80%), not +70%.\n\nDirection, target movement and the throwing trajectory still matter. The perk does not increase damage or guarantee a hit. The mythic spear's trigger-fired projectiles are separate from the thrown spear and do not receive this range bonus.",
+    "ru": "Помогает выбрать цель для броска копья на большем расстоянии, но не ускоряет полёт. Бонус перемножается с EXO «Дальность метания»: +20% от оружия и +50% от EXO дают ×1,8 к дальности поиска цели (+80%), не +70%.\n\nВсё ещё важны направление, движение цели и траектория. Перк не повышает урон и не гарантирует попадание. Снаряды мифического копья, выпускаемые курком, — отдельная атака, не бросок самого копья; этот бонус дальности на них не действует."
+  },
+  "131": {
+    "label": "Throw Damage",
+    "en": "Only applies to physical spear hits during its assisted-throw state, which normally lasts up to 3 s. A thrust while holding the spear does not qualify.\n\nMultiplies with other applicable damage bonuses: +20% Throw Damage and +100% EXO Might give ×2.4 (+140%), not +120%, before hit-zone and other modifiers. The separate projectiles fired by the mythic spear do not receive this bonus: they are not throws of the physical spear.",
+    "ru": "Усиливает попадание самим копьём после броска с успешно сработавшей помощью наведения — обычно в течение 3 с. Укол копьём из руки не подходит.\n\nПеремножается с другими действующими бонусами урона: «Урон при метании» +20% и EXO «Мощь» +100% дают ×2,4 (+140%), не +120%, до учёта зоны и остальных поправок. Отдельные снаряды мифического копья этот бонус не получают: они не являются бросками самого копья."
+  },
+  "132": {
+    "label": "Explosions",
+    "en": "Can trigger on a thrust or strike with the spear in your hand, not just a throw. Fire and this perk can amplify one shared explosion: 50 calculated damage becomes 100 damage with one ×2 factor or 200 damage with both (×4).\n\nOn a normal hit without a stab, the explosion replaces direct damage. Stabs follow additional rules, so this is not a guaranteed '100% hit plus 200% explosion'.\n\nAn ordinary proc requires an accepted enemy hit; striking the ground alone does not trigger this perk. A mythic ability uses its own rules.",
+    "ru": "Может сработать при уколе или ударе копьём из руки, не только при броске. Огонь и перк могут усилить один общий взрыв: расчётные 50 ед. урона становятся 100 ед. от одного множителя ×2 или 200 ед. от обоих (×4).\n\nПри обычном ударе без укола взрыв заменяет прямой урон. Уколы имеют дополнительные правила, поэтому это не гарантированные «100% удара плюс 200% взрыва».\n\nОбычному срабатыванию нужно засчитанное попадание по врагу; один удар по земле этот перк не включает. Мифическая способность использует собственные правила."
+  },
+  "140": {
+    "label": "Spectral Attack",
+    "en": "Deals a follow-up hit to the same target after about 0.75 s, provided it is still alive. Switching to another weapon you brought does not cancel it. Its 25–75% share is based on the stored hit damage, not the health the enemy actually lost.\n\nFor example, a stored 60-damage hit and a 50% follow-up give 30 damage before the target's defenses and hit-zone rules are applied again. The final result need not equal half the damage dealt by the first hit.",
+    "ru": "Примерно через 0,75 с наносит повторный удар по той же цели, если она ещё жива. Переключение на другое взятое оружие его не отменяет. Доля 25–75% берётся от сохранённого урона попадания, а не от реально потерянного врагом здоровья.\n\nНапример, при сохранённых 60 ед. урона повтор на 50% даёт 30 ед. до повторного учёта защиты и зоны попадания цели. Поэтому итоговый урон не обязательно равен половине урона первого удара."
+  },
+  "141": {
+    "label": "Undead Fortune",
+    "en": "No kill or undead target is required. All your weapons share one 2 s cooldown; switching weapons does not reset it. Coin amount and the opportunity to spawn loot are checked separately, so each hit is not a guaranteed payout.\n\nThe proc itself grants no XP. Coins must be picked up: each unit of gold collected during a mission adds 0.5 party action XP before final reward bonuses. Uncollected coins add neither collected gold nor pickup XP.",
+    "ru": "Убийство и цель из нежити не обязательны. Перезарядка 2 с общая для всего вашего оружия; переключение её не сбрасывает. Количество монет и возможность создать добычу определяются отдельно, поэтому каждый удар не гарантирует выплату.\n\nСамо срабатывание XP не начисляет. Монеты нужно подобрать: каждая единица золота, собранная в миссии, добавляет группе 0,5 XP за действия до итоговых бонусов награды. Неподобранные монеты не добавляют ни собранного золота, ни опыта за подбор."
+  }
+}

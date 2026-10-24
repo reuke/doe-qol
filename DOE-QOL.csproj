@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>DOE-QOL</AssemblyName>
+    <RootNamespace>DoeQol</RootNamespace>
+    <Version>0.7.0</Version>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <NoWarn>$(NoWarn);CS0649;CS0169;CS0108;CS0114</NoWarn>
+    <GameDir Condition="'$(GameDir)' == ''">$(DOE_GAME_DIR)</GameDir>
+    <MelonNet6Dir Condition="'$(MelonNet6Dir)' == ''">$(GameDir)\MelonLoader\net6</MelonNet6Dir>
+    <Il2CppAssembliesDir Condition="'$(Il2CppAssembliesDir)' == ''">$(GameDir)\MelonLoader\Il2CppAssemblies</Il2CppAssembliesDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Content\*.json" WithCulture="false" />
+    <Content Include="Content\*.json" CopyToOutputDirectory="PreserveNewest" />
+    <Reference Include="MelonLoader"><HintPath>$(MelonNet6Dir)\MelonLoader.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(MelonNet6Dir)\0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2CppInterop.Runtime"><HintPath>$(MelonNet6Dir)\Il2CppInterop.Runtime.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2CppInterop.Common"><HintPath>$(MelonNet6Dir)\Il2CppInterop.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Newtonsoft.Json"><HintPath>$(MelonNet6Dir)\Newtonsoft.Json.dll</HintPath><Private>false</Private></Reference>
+    <Il2CppAssembly Include="$(Il2CppAssembliesDir)\*.dll" />
+  </ItemGroup>
+
+  <Target Name="AddGeneratedIl2CppReferences" BeforeTargets="BeforeResolveReferences">
+    <Error Condition="!Exists('$(MelonNet6Dir)\MelonLoader.dll')"
+           Text="MelonLoader libraries not found. Set GameDir to your game installation with MelonLoader 0.7.3 installed." />
+    <Error Condition="!Exists('$(Il2CppAssembliesDir)\Assembly-CSharp.dll')"
+           Text="Generated game references not found. Run the game once with MelonLoader to generate its IL2CPP assemblies." />
+    <ItemGroup>
+      <Reference Include="@(Il2CppAssembly->'%(Filename)')">
+        <HintPath>%(Il2CppAssembly.FullPath)</HintPath>
+        <Private>false</Private>
+      </Reference>
+    </ItemGroup>
+  </Target>
+</Project>

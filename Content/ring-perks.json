@@ -1,0 +1,162 @@
+{
+  "10": {
+    "label": "Critical Strike",
+    "en": "Two +10% rings add up to +20%. The bonus is based on damage before the critical: ×3 becomes ×3.2, not ×3.6. It boosts each successful weapon or EXO critical separately, not the chance of a critical.\n\nA headshot is not required. The hit zone has its own multiplier: a Skeleton Archer's unarmored head gives ×3 even without a critical. With a ×3 critical, that gives ×9; with the +20% ring bonus, the ×3 zone and ×3.2 critical give ×9.6. Other defenses and target states still apply.",
+    "ru": "Два кольца по +10% дают в сумме +20%. Прибавка считается от урона до крита: ×3 становится ×3,2, не ×3,6. Она усиливает каждый сработавший крит оружия или EXO отдельно, но не повышает шанс крита.\n\nПопадание в голову не требуется. У зоны попадания свой множитель: голова скелета-лучника без брони даёт ×3 и без крита. С критом ×3 получается ×9; с кольцевым бонусом +20% зона ×3 и крит ×3,2 дают ×9,6. Остальная защита и состояния цели по-прежнему учитываются."
+  },
+  "11": {
+    "label": "Stagger Mastery",
+    "en": "Bonuses from two rings add together: +20% and +20% give +40% (×1.4), not ×1.44. The enemy must be physically knocked off balance or knocked down; flinching from a hit or being stunned by poison is not enough.\n\nMultiplies with other applicable damage bonuses, including criticals and hit zones: ×1.4 and a ×3 zone give ×4.2. Applies to melee hits, thrown weapons and bow arrows, but not direct hits from crossbow bolts or staff projectiles.",
+    "ru": "Бонусы двух колец складываются: +20% и +20% дают +40% (×1,4), не ×1,44. Враг должен физически потерять равновесие или упасть: простой реакции на удар или оглушения ядом недостаточно.\n\nПеремножается с другими действующими бонусами урона, в том числе критом и зоной попадания: ×1,4 и зона ×3 дают ×4,2. Действует на удары и броски оружия, а также стрелы лука, но не на прямые попадания арбалетных болтов и снарядов посоха."
+  },
+  "12": {
+    "label": "Backstab",
+    "en": "Bonuses from two rings add together: +30% and +40% give +70% (×1.7). You must be behind the enemy when the hit lands. You do not need to hit its back or remain undetected.\n\nMultiplies with other applicable damage bonuses, including criticals and hit zones: ×1.7 and a ×3 zone give ×5.1. Thrown weapons and bow arrows can benefit too. Direct hits from crossbow bolts or staff projectiles do not receive this bonus.",
+    "ru": "Бонусы двух колец складываются: +30% и +40% дают +70% (×1,7). Нужно находиться позади врага в момент попадания. Бить именно в спину или оставаться незамеченным не требуется.\n\nПеремножается с другими действующими бонусами урона, в том числе критом и зоной попадания: ×1,7 и зона ×3 дают ×5,1. Действует и на броски оружия, и на стрелы лука. Прямые попадания арбалетных болтов и снарядов посоха этот бонус не получают."
+  },
+  "13": {
+    "label": "Precision Shot",
+    "en": "Bonuses from two rings add together: +30% and +30% give +60% (×1.6). This multiplies the head's own hit-zone bonus: with a ×3 head zone, the result is ×4.8 before other modifiers. A critical is not required; if one triggers, its multiplier applies separately.\n\nWorks with melee hits to the head as well as bow arrows. Direct crossbow bolts and staff projectiles do not receive this ring bonus. Head-zone multipliers vary between enemies.",
+    "ru": "Бонусы двух колец складываются: +30% и +30% дают +60% (×1,6). Бонус перемножается с собственным множителем головы: если зона даёт ×3, получается ×4,8 до остальных поправок. Крит не требуется; если он сработает, его множитель применяется отдельно.\n\nДействует и на удары в голову в ближнем бою, и на стрелы лука. Прямые попадания арбалетных болтов и снарядов посоха этот кольцевой бонус не получают. У разных врагов множитель головы различается."
+  },
+  "14": {
+    "label": "Armor Penetration",
+    "en": "Two rings add penetration: 0.5 + 0.5 = 1 armor unit, not 1%. Against an unarmored target this gives ×2 damage; armored results depend on the body part.\n\nPenetration boosts your physical hit, then the hit-zone multiplier still uses the target's original armor. It does not remove armor for the party or restore an armored head's unarmored multiplier. Doubling penetration need not double damage. Direct crossbow bolts and staff projectiles do not receive this ring bonus.",
+    "ru": "Пробивание двух колец складывается: 0,5 + 0,5 = 1 ед. брони, не 1%. По цели без брони это даёт ×2 к урону; при наличии брони результат зависит от части тела.\n\nСначала пробивание усиливает ваш физический удар, затем множитель зоны всё ещё использует исходную броню цели. Кольцо не снимает броню для группы и не возвращает бронированной голове её множитель без брони. Удвоение пробивания не обязано удваивать урон. Прямые болты и снаряды посоха этот бонус не получают."
+  },
+  "30": {
+    "label": "Damage Cap",
+    "en": "Lower is better. Of two damage caps, the lower one applies: 6 and 4.5 HP give one 4.5 HP cap, with no extra protection from an identical second ring. At equal tier and rarity, a better roll lowers or preserves this cap after rounding.\n\nThe cap applies after ordinary damage reductions. Hits with incoming damage of 100 or more bypass it; it cannot prevent every lethal attack.",
+    "ru": "Меньшее значение лучше. Из двух пределов действует меньший: 6 и 4,5 HP дают один предел 4,5 HP; одинаковое второе кольцо защиты не добавит. При тех же тире и редкости более высокий ролл понижает или сохраняет предел после округления.\n\nПредел применяется после обычного снижения урона. Удары с исходным уроном от 100 обходят его; от любой смертельной атаки он не спасает."
+  },
+  "31": {
+    "label": "Overheal",
+    "en": "Bonuses from two rings add together: +10% and +20% give +30% maximum health. The normal player maximum of 12 health points becomes 15.6 health points, not 15.84 health points.\n\nThe ring does not heal you on its own. Potions and regeneration can fill the extra capacity; fixed healing amounts do not grow with it. The Last Stand ring effect uses this higher maximum to determine its half-health threshold.",
+    "ru": "Бонусы двух колец складываются: +10% и +20% дают +30% к максимуму здоровья. Обычный максимум игрока 12 ед. здоровья вырастет до 15,6 ед., не до 15,84 ед.\n\nСамо кольцо не лечит. Дополнительный запас можно восполнить зельями и регенерацией; фиксированные порции лечения от этого не увеличиваются. Кольцевой «Последний рубеж» определяет порог половины здоровья уже по повышенному максимуму."
+  },
+  "33": {
+    "label": "Shield Guard",
+    "en": "The rings reduce the remaining damage: two 20% rings give 36% damage reduction with one shield, not 40%. With a shield in each hand, the same pair gives about 59% reduction.\n\nYou only need to hold the shield; it need not block the hit. Other applicable defenses reduce the remaining damage in turn rather than adding all protection percentages together. Hits with 100 or more incoming damage bypass this reduction. Normal player maximum: 12 health points.",
+    "ru": "Кольца уменьшают оставшийся урон: два кольца по 20% дают снижение на 36% с одним щитом, не на 40%. Со щитом в каждой руке та же пара даёт около 59% снижения.\n\nДостаточно держать щит — блокировать им удар не нужно. Другие действующие защитные эффекты тоже уменьшают оставшийся урон, а не прибавляют свои проценты к общей сумме. Удары с исходным уроном от 100 ед. обходят это снижение. Обычный максимум здоровья игрока — 12 ед."
+  },
+  "34": {
+    "label": "Last Stand",
+    "en": "Two 20% rings give 36% damage reduction, not 40%: each reduces the damage left after the other. Works at exactly half health too; health is checked before the hit deals damage. Normal maximum health is 12 health points, so the threshold is 6 health points.\n\nIn a different pairing, +20% Overheal raises the maximum to 14.4 health points and the threshold to 7.2 health points. This ring is separate from the dying Last Stand state. Hits with 100 or more incoming damage bypass this reduction; other applicable defenses reduce the remaining damage separately.",
+    "ru": "Два кольца по 20% дают снижение урона на 36%, не на 40%: каждое уменьшает оставшийся урон. Эффект работает и ровно при половине здоровья; проверка происходит до получения урона от удара. Обычный максимум игрока — 12 ед. здоровья, порог — 6 ед.\n\nВ другой паре — со «Сверхисцелением» +20% — максимум вырастет до 14,4 ед., а порог до 7,2 ед. Это не предсмертный «Последний шанс», а отдельный эффект кольца. Исходный урон от 100 ед. обходит это снижение; другие действующие защитные эффекты отдельно уменьшают остаток."
+  },
+  "35": {
+    "label": "Medic Specialist",
+    "en": "When ready, the ability revives an eligible fallen ally with one press; it never automatically revives you. A shorter recharge is better. Two rings with 240 s and 160 s recharge give one ability recharging in 160 s, not two instant revives.\n\nDuring recharge, ordinary rescue requires a continuous 3.75 s hold instead of 5 s, or about 3 s with another rescuer. The second ring does not further shorten the hold. A better roll changes recharge, not this passive hold-time bonus.",
+    "ru": "Когда способность готова, подходящего павшего союзника можно оживить одним нажатием; вас самих кольцо автоматически не воскрешает. Короткая перезарядка лучше. Кольца на 240 и 160 с дают одну способность с перезарядкой 160 с, не два мгновенных оживления.\n\nВо время перезарядки обычное спасение требует непрерывно удерживать кнопку 3,75 с вместо 5 с, с ещё одним помощником — около 3 с. Второе кольцо удержание не ускоряет. Лучший ролл меняет перезарядку, не этот пассивный бонус."
+  },
+  "36": {
+    "label": "Iron Muscle",
+    "en": "A held weapon must have Attack Power, Stab Damage, Unblockable or Knockback Distance; Throw Damage does not qualify. Two 20% rings give 36% melee damage reduction with one qualifying hand, not 40%, or about 59% with two. Gripping one weapon with both hands counts too, if it supports that grip.\n\nSwitching to another carried weapon can activate or deactivate the bonus. Other defenses reduce the remaining damage. Hits with 100 or more incoming damage bypass this reduction. Normal player maximum: 12 health points.",
+    "ru": "На оружии в руке нужна «Сила атаки», «Урон колющих ударов», «Неблокируемые удары» или «Дальность отбрасывания»; «Урон при метании» не подходит. Два кольца по 20% снижают урон ближних атак на 36% с одной подходящей рукой, не на 40%, или примерно на 59% с двумя. Хват одного оружия двумя руками тоже подходит, если оружие его поддерживает.\n\nСмена оружия в руках может включить или выключить бонус. Остальная защита уменьшает оставшийся урон. Удары с исходным уроном от 100 ед. обходят это снижение. Обычный максимум здоровья игрока — 12 ед."
+  },
+  "50": {
+    "label": "Purity",
+    "en": "Two 20% rings give a 36% chance to resist, not 40%: the chance of receiving the debuff is 80% × 80% = 64%. Prevents poison, webs or freezing instead of merely shortening them. It does not cancel the hit's damage.\n\nArctic Warrior and Biohazard provide another check against freezing or poison respectively. For example, 20% Purity and an active 30% resistance give a combined 44% chance to avoid that debuff, not 50%.",
+    "ru": "Два кольца по 20% дают шанс сопротивления 36%, не 40%: риск получить дебафф составляет 80% × 80% = 64%. Предотвращает отравление, паутину или заморозку, а не просто сокращает их срок. Урон самого попадания не отменяет.\n\n«Воин льда» и «Биоугроза» дают ещё одну проверку против заморозки и яда соответственно. Например, «Чистота» 20% и активное сопротивление 30% вместе дают шанс избежать этого дебаффа 44%, не 50%."
+  },
+  "51": {
+    "label": "Toxin Amplifier",
+    "en": "Two rings add their bonuses: +10% and +10% give +20% damage (×1.2), multiplying with other applicable bonuses. The enemy must already be stunned before the hit; the hit that first causes poison cannot benefit from its future stun.\n\nThat boosted hit can then remove the stun. Intrinsic Poison plus the dagger Poison perk does not double this ring bonus; Freeze alone does not qualify. Stagger Mastery combines with it only if both separate conditions hold. Physical hits, throws and bow arrows qualify; direct crossbow bolts and staff projectiles do not.",
+    "ru": "Бонусы двух колец складываются: +10% и +10% дают +20% урона (×1,2), перемножаясь с другими подходящими бонусами. Враг должен быть оглушён до попадания; первый отравляющий удар не получает бонус за будущее оглушение.\n\nУсиленное попадание может затем снять оглушение. Собственный яд и перк «Яд» не удваивают бонус кольца; одна заморозка не подходит. «Мастерство ошеломления» сочетается с ним лишь при выполнении обоих разных условий. Подходят физические удары, броски и стрелы лука, но не прямые болты или снаряды посоха."
+  },
+  "53": {
+    "label": "Potion Master",
+    "en": "Despite the description, the buffs from Quad Damage, haste and invisibility potions are not extended. Two rings add their listed bonuses, but the sum does not change the actual duration.\n\nFor example, two +10% rings total +20%, yet a normal 30 s potion buff still lasts 30 s, not 36 s. Kill Momentum works differently: your kills can restore time already used from a buff.",
+    "ru": "Вопреки описанию, баффы зелий четырёхкратного урона, ускорения и невидимости не продлеваются. Указанные бонусы двух колец складываются, но сумма не меняет реальную длительность.\n\nНапример, два кольца по +10% дают в сумме +20%, однако обычный бафф на 30 с всё равно длится 30 с, не 36 с. «Азарт убийства» действует иначе: ваши убийства могут возвращать уже потраченное время баффа."
+  },
+  "54": {
+    "label": "Kill Momentum",
+    "en": "Time bonuses from two rings add together: +0.5 s and +1 s restore 1.5 s per qualifying kill you make. They restore time already used from the active buff, without increasing its maximum duration.\n\nFor example, a 30 s buff with 29 s left returns to 30 s after that kill, not 30.5 s. Repeated kills can keep it active, but cannot build up unlimited extra time. Your allies' kills do not extend your buff.",
+    "ru": "Прибавки двух колец складываются: +0,5 с и +1 с возвращают 1,5 с за подходящее убийство, совершённое вами. Возвращается уже потраченное время активного баффа; его максимальная длительность не растёт.\n\nНапример, если у баффа на 30 с осталось 29 с, после такого убийства снова будет 30 с, не 30,5 с. Повторные убийства могут поддерживать эффект, но не позволяют накопить бесконечный запас времени. Убийства союзников ваш бафф не продлевают."
+  },
+  "55": {
+    "label": "Arctic Warrior",
+    "en": "Requires intrinsic Ice on a held weapon, not an ice-colored model or an ice staff spell. No successful Freeze proc is needed. Two 20% rings give 36% freeze resistance with one qualifying hand, or 59.04% with two; a supported two-handed grip can count twice.\n\nOne 20% Arctic Warrior ring with two qualifying hands gives 36%; a 20% Purity ring in the other slot raises this to 48.8%. These are alternative two-ring loadouts. The ring prevents Freeze, not the hit's damage; Antifreeze separately shortens Freeze that still gets through.",
+    "ru": "Нужна собственная ледяная стихия оружия в руке, не ледяной вид или заклинание посоха. Ждать успешной заморозки не нужно. Два кольца по 20% дают сопротивление заморозке 36% с одной подходящей рукой или 59,04% с двумя; допустимый двуручный хват тоже учитывается дважды.\n\nОдин «Воин льда» 20% при двух подходящих руках даёт 36%; «Чистота» 20% во втором слоте повышает итог до 48,8%. Это другой комплект из двух колец. Кольцо предотвращает заморозку, не урон попадания; EXO «Морозостойкость» отдельно сокращает всё же наложенную заморозку."
+  },
+  "56": {
+    "label": "Blastproof",
+    "en": "Requires intrinsic Fire or the named axe/spear Explosions or hammer Area Damage perk on a held weapon. Having both properties in one hand still counts once; no proc is needed. Blasts enabled only by Imbued Strength do not supply those properties.\n\nTwo 20% rings reduce Fire-type damage by 36% with one qualifying hand or 59.04% with two; a supported two-handed grip can count twice. Other defenses reduce the remainder separately. Not every explosion deals Fire damage, and incoming damage of 100 or more bypasses this reduction.",
+    "ru": "Нужна собственная огненная стихия либо перк «Взрывы» топора/копья или «Урон по области» молота на оружии в руке. Оба свойства в одной руке всё равно считаются один раз; ждать прока не нужно. Взрывы только от «Шанса срабатывания перков» эти свойства не заменяют.\n\nДва кольца по 20% снижают урон типа Fire на 36% с одной подходящей рукой или 59,04% с двумя; допустимый двуручный хват тоже считается дважды. Другая защита отдельно уменьшает остаток. Не всякий взрыв наносит Fire; исходный урон от 100 обходит это снижение."
+  },
+  "57": {
+    "label": "Biohazard",
+    "en": "Requires intrinsic Poison or the named dagger Poison perk on a held weapon. Both on one dagger count as one qualifying hand, not two; temporary procs from Imbued Strength do not qualify. This resists poison on you, not poison on enemies, webs or Freeze.\n\nTwo 20% rings give 36% resistance with one qualifying hand or 59.04% with two, including a supported two-handed grip. Alternatively, one 20% Biohazard ring with two hands gives 36%; a 20% Purity ring in the other slot makes it 48.8%. Neither shortens poison already applied.",
+    "ru": "Нужна собственная ядовитая стихия или перк «Яд» кинжала на оружии в руке. Оба свойства одного кинжала — одна подходящая рука, не две; временный яд от «Шанса срабатывания перков» не подходит. Это сопротивление вашему отравлению, не яд врагов, паутина или заморозка.\n\nДва кольца по 20% дают сопротивление 36% с одной подходящей рукой или 59,04% с двумя, включая допустимый двуручный хват. Другой комплект: одна «Биоугроза» 20% при двух руках даёт 36%, а «Чистота» 20% во втором слоте — итог 48,8%. Уже наложенный яд не сокращается."
+  },
+  "70": {
+    "label": "Mythic Haste",
+    "en": "Bonuses from two rings add together: +10% and +10% shorten recovery by 20%. A normal 10 s recovery becomes 8 s, not about 8.3 s. The rings reduce the waiting time directly rather than increasing charging speed.\n\nOnly affects recovery after the mythic charge runs out. The normal 1 s trigger charge and the lifetime of a ready charge stay the same. Different weapons still spend that charge in different ways.",
+    "ru": "Бонусы двух колец складываются: +10% и +10% сокращают восстановление на 20%. Обычные 10 с превращаются в 8 с, не примерно в 8,3 с. Кольца сокращают само ожидание, а не повышают скорость зарядки.\n\nДействует только на восстановление после исчерпания мифического заряда. Обычная зарядка курком за 1 с и время сохранения готового заряда не меняются. Разное оружие по-прежнему расходует заряд по своим правилам."
+  },
+  "71": {
+    "label": "Bloodlust",
+    "en": "Healing from two rings adds together: 0.6 health points + 1.2 health points = 1.8 health points per qualifying kill you make. Normal maximum health is 12 health points, so this is 15% of that maximum, not a share of damage dealt. These are base amounts; Half Power Potions reduces the healing.\n\nOnly you are healed, not the whole party, and allies' kills do not trigger it. Healing stops at your current maximum. Overheal raises that ceiling without increasing the amount restored per kill.",
+    "ru": "Лечение двух колец складывается: 0,6 ед. здоровья + 1,2 ед. здоровья = 1,8 ед. за засчитанное вам убийство. Обычный максимум игрока — 12 ед.: в примере это 15% от него, не доля нанесённого урона. Приведены базовые значения; «Зелья вдвое слабее» уменьшают лечение.\n\nКольцо лечит только вас, не всю группу; убийства союзников его не запускают. Лечение ограничено текущим максимумом. «Сверхисцеление» повышает этот предел, но не увеличивает порцию за убийство."
+  },
+  "72": {
+    "label": "Combat Rush",
+    "en": "Bonuses from two rings add together: +10% and +10% give +20%, without extending the effect. After the game's movement adjustment, these rings alone increase normal speed by about 8%, not 20%. Other speed bonuses can change the result.\n\nDespite the description, the effect lasts 1.5 s, not 2 s. Further healing refreshes it; regeneration can trigger it too. The amount healed does not affect the speed bonus. Normal maximum health is 12 health points.",
+    "ru": "Бонусы двух колец складываются: +10% и +10% дают +20%, но не продлевают эффект. Из-за дополнительной поправки скорости в игре эта пара без других ускорений даёт примерно +8%, не +20%. С другими бонусами результат меняется.\n\nВопреки описанию, эффект длится 1,5 с, не 2 с. Новое лечение обновляет его; регенерация тоже может его запустить. Количество восстановленного здоровья не влияет на бонус скорости. Обычный максимум здоровья игрока — 12 ед."
+  },
+  "73": {
+    "label": "Battle Frenzy",
+    "en": "Two +4% rings give a combined +8% bonus, not +8.16%. The effect still lasts 1 s; another qualifying hit refreshes it rather than adding time.\n\nThe game's movement adjustment means small bonuses may not make you faster. This pair alone does not increase normal speed, but combined with rank 1 Haste it gives about +6.9%. The rings can therefore help as part of a speed-focused loadout even when they do nothing on their own.",
+    "ru": "Два кольца по +4% дают общий бонус +8%, не +8,16%. Эффект по-прежнему длится 1 с; следующее засчитанное попадание обновляет его, а не добавляет время.\n\nИз-за дополнительной поправки скорости в игре небольшой бонус может не давать ускорения. Сама по себе эта пара не повышает обычную скорость, но вместе с EXO «Ускорение» ранга 1 даёт примерно +6,9%. Поэтому кольца могут быть полезны в сочетании с другими ускорениями, даже если по отдельности не делают вас быстрее."
+  },
+  "74": {
+    "label": "Killing Spree",
+    "en": "Two +10% rings give a combined +20% bonus, without extending the effect. With no other speed bonuses, the game's movement adjustment reduces the actual gain to about 8%.\n\nDespite the description, a qualifying kill you make grants the effect for 2 s, not 3 s. Further kills refresh those 2 s; they do not add another +20% each time. Other active speed bonuses can change the final gain.",
+    "ru": "Два кольца по +10% дают общий бонус +20%, но не продлевают эффект. Без других ускорений дополнительная поправка скорости в игре снижает фактическую прибавку примерно до +8%.\n\nВопреки описанию, засчитанное вам убийство включает эффект на 2 с, не на 3 с. Следующие убийства обновляют эти 2 с, а не прибавляют каждый раз ещё +20%. Другие активные ускорения могут изменить итоговую скорость."
+  },
+  "75": {
+    "label": "Nanite Surge",
+    "en": "Two +10% rings give +20% EXO amplification. This increases the selected EXO's bonus, not the whole result: +50% damage becomes +60%, not +80%. Proc chances also increase: a 40% EXO chance becomes 48%, not 60%.\n\nOnly selected EXO perks benefit. Allies' rings do not add to your bonus. Gemini rounds extra energy down to a whole number when you insert a gem. Hit-zone multipliers, such as the bonus for hitting a head, are unchanged.",
+    "ru": "Два кольца по +10% дают усиление EXO +20%. Усиливается прибавка выбранного EXO, не весь результат: +50% урона становятся +60%, не +80%. Шансы срабатывания тоже растут: шанс EXO 40% станет 48%, не 60%.\n\nДействует только на выбранные EXO. Кольца союзников не прибавляются к вашему бонусу. У «Резерва энергии» добавочная энергия округляется вниз до целого при вставке камня. Множители зон попадания, например головы, не меняются."
+  },
+  "76": {
+    "label": "Slipstream",
+    "en": "Requires the actual Slowing perk on a held weapon, not a weapon that slows its wielder. Slowing enabled only by Imbued Strength does not qualify. Two +6% rings add to +12% before hand counting and the movement adjustment: alone, about +0.8% normal speed with one qualifying hand or +10.3% with two.\n\nA supported two-handed grip can count twice. Haste and other speed bonuses change the result; switching held weapons can enable or disable the bonus.",
+    "ru": "Нужен сам перк «Замедление» на оружии в руке, не оружие, замедляющее владельца. Замедление только от «Шанса срабатывания перков» не подходит. Два кольца по +6% дают +12% до учёта рук и поправки движения: отдельно около +0,8% обычной скорости с одной подходящей рукой или +10,3% с двумя.\n\nДопустимый двуручный хват может считаться дважды. «Ускорение» и другие бонусы скорости меняют результат; смена оружия в руках может включить или отключить эффект."
+  },
+  "90": {
+    "label": "Gold Rush",
+    "en": "Your two rings add together: +10% and +15% give +25%. The whole party uses the highest combined bonus from any one player. If an ally has +20%, the party gets +25%, not +45%.\n\nThe bonus increases the base loot chance proportionally: a nominal 20% chance becomes 25% with a +25% bonus, not 45%, before rounding and other loot rules. It does not increase the coins in each drop or guarantee that the drop is gold.\n\nXP changes only indirectly: extra coins must be collected during the mission, granting 0.5 action XP per gold unit before final bonuses. The bonus does not increase XP per kill or per coin.",
+    "ru": "Бонусы ваших двух колец складываются: +10% и +15% дают +25%. Вся группа получает наибольший суммарный бонус одного игрока. Если у союзника +20%, группа получит +25%, не +45%.\n\nБонус применяется к исходному шансу добычи, а не прибавляется к нему в процентных пунктах: расчётный шанс 20% с бонусом +25% становится 25%, не 45%, до округления и прочих правил выпадения. Не увеличивает число монет в находке и не гарантирует, что выпадет именно золото.\n\nXP меняется лишь косвенно: дополнительные монеты нужно собрать в миссии — по 0,5 XP за единицу золота до итоговых бонусов. Опыт за убийство или единицу монет бонус не увеличивает."
+  },
+  "91": {
+    "label": "Weapon Finder",
+    "en": "Two rings add their chances: 3% and 5% give one 8% check, not two attempts. Success raises the item by 1 tier, up to tier 7, without changing rarity, seed or original roll. Difficulty's separate tier bonus can combine with it.\n\nThe check occurs when chest loot is created, including normally generated Crypt ring rewards; pickup does not reroll it. This is your personal bonus, not the party's sum. It does not add XP for opening the chest or picking up the item.",
+    "ru": "Шансы двух колец складываются: 3% и 5% дают одну проверку на 8%, не две попытки. Успех повышает тир предмета на 1, до тира 7, без смены редкости, сида и исходного ролла. Отдельная прибавка тира за сложность может сочетаться с этой.\n\nПроверка идёт при создании сундуковой добычи, включая обычные кольцевые награды крипты; подбор её не повторяет. Бонус личный, не сумма группы. Дополнительного XP за сундук или подбор предмета он не даёт."
+  },
+  "92": {
+    "label": "Attack Delay",
+    "en": "Your two rings add their chances: 10% and 15% give 25%. The party uses the highest total from one player; an ally's 20% does not turn it into 45%.\n\nA successful roll delays the enemy's next melee attack attempt. It cannot stop an attack already underway or a projectile already fired. Counterattacks after interrupted necromancy ignore it. A 25% chance to delay an attempt does not mean enemies attack 25% less often.",
+    "ru": "Шансы ваших двух колец складываются: 10% и 15% дают 25%. Для группы берётся наибольшая сумма одного игрока; 20% союзника не превращают её в 45%.\n\nПри срабатывании откладывает следующую попытку врага атаковать в ближнем бою. Не останавливает уже начатую атаку или выпущенный снаряд. Контратаки после срыва некромантии игнорируют эффект. Шанс 25% отсрочить попытку не означает, что враги будут атаковать на 25% реже."
+  },
+  "93": {
+    "label": "Agility",
+    "en": "Requires Criticals on a weapon in your hand, not an EXO critical. Having the perk is enough: you do not need to land a critical or a headshot. Two 10% rings give a 20% chance to avoid incoming damage with one qualifying hand, or 36% with two. One weapon held in both hands also counts if it supports that grip.\n\nThis can prevent the damage entirely; it does not reduce every hit by 20%. Switching between weapons you brought can activate or deactivate the bonus. Normal maximum health is 12 health points.\n\nA critical enabled only by Imbued Strength does not provide the required permanent weapon perk.",
+    "ru": "Нужен перк «Критические удары» на оружии в руке, не EXO. Достаточно наличия перка: наносить крит или попадать в голову не нужно. Два кольца по 10% дают шанс полностью избежать входящего урона 20% с одной подходящей рукой или 36% с двумя. Один предмет в двух руках тоже подходит, если поддерживает такой хват.\n\nЭто шанс избежать урона целиком, а не уменьшение каждого удара на 20%. Переключение между взятыми оружиями может включить или отключить бонус. Обычный максимум здоровья игрока — 12 ед.\n\nКрит только от «Шанса срабатывания перков» не заменяет нужный постоянный перк оружия."
+  },
+  "94": {
+    "label": "Element Boost",
+    "en": "Two +5 percentage-point rings give +10 points: a 20% elemental check becomes 30%, not 22%. No intrinsic element means no new element is created. For a Poison dagger this boosts only intrinsic Poison, not the later named Poison perk.\n\nOrdinary arrow/bolt preparation checks weapon critical, then element, then Slow; the first success skips later checks. Even an empty element check boosted by this ring can skip Slow without creating an elemental shot. These are not independent proc chances.",
+    "ru": "Два кольца по +5 п. п. дают +10 п. п.: стихийная проверка 20% становится 30%, не 22%. Без собственной стихии новая не появляется. У ядовитого кинжала усиливается только собственный яд, не поздняя проверка перка «Яд».\n\nПри подготовке обычной стрелы/болта проверяются оружейный крит, стихия, затем замедление; первый успех пропускает поздние проверки. Даже усиленная пустая проверка стихии может пропустить замедление, не создавая стихийного выстрела. Эти шансы не независимы."
+  },
+  "95": {
+    "label": "Riposte",
+    "en": "Chances from two rings add together: 10% and 20% give 30%, not 28%. A successful proc starts one shared 3 s cooldown; the second ring does not get a separate timer.\n\nThe effect hits an area around you about 2 s later, rather than instantly shoving the attacker. It can affect other nearby enemies and miss an attacker farther away. Whether an enemy is actually pushed back depends on its reactions; knockback is not guaranteed.",
+    "ru": "Шансы двух колец складываются: 10% и 20% дают 30%, не 28%. Срабатывание запускает общую перезарядку на 3 с; у второго кольца нет отдельного таймера.\n\nПримерно через 2 с эффект действует на область вокруг вас, а не мгновенно толкает напавшего. Он может задеть других врагов рядом и не достать того, кто атаковал издалека. Будет ли враг действительно отброшен, зависит от его реакции; гарантии отбрасывания нет."
+  },
+  "96": {
+    "label": "Imbued Strength",
+    "en": "Raises weapon critical chance even without a Critical perk on the weapon, provided its type supports that critical check. Two +5 percentage-point rings give +10 points: a 20% weapon-perk check becomes 30%, not 22%. EXO chances are unchanged. Some weapon types can also roll Vampire, Poison, Slow or explosions from a zero base without that named perk; no permanent perk slot is added.\n\nFor a dagger without Poison or Vampire properties, +10 points gives a 10% early Vampire check and a 10% late Poison check: if healing is allowed, the resulting Poison-type chance is 9%, not 10%. On ordinary arrows/bolts, raising early critical chance can displace later element or Slow choices.",
+    "ru": "Повышает шанс крита даже без перка Critical на оружии, если его тип поддерживает эту проверку. Два кольца по +5 п. п. дают +10 п. п.: проверка оружейного перка 20% становится 30%, не 22%. Шансы EXO не меняются. У подходящих видов оружия вампиризм, яд, замедление или взрыв тоже могут проверяться от нулевой базы без такого перка; постоянный слот не появляется.\n\nУ кинжала без яда и вампиризма +10 п. п. дают раннюю проверку вампиризма 10% и позднюю проверку яда 10%: при допуске лечения итоговый шанс ядовитого типа — 9%, не 10%. У обычных стрел/болтов рост раннего шанса крита может вытеснять позднюю стихию или замедление."
+  }
+}

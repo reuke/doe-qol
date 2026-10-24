@@ -1,0 +1,162 @@
+{
+  "10": {
+    "label": "AttackCriticalStrike",
+    "en": "Critical Strike\nIncreases critical damage by {0} percentage points",
+    "ru": "Критический удар\nУвеличивает критический урон на {0} п. п."
+  },
+  "11": {
+    "label": "AttackStaggerMastery",
+    "en": "Stagger Mastery\nIncreases damage to staggered enemies by {0}",
+    "ru": "Мастерство ошеломления\nУвеличивает урон по потерявшим равновесие врагам на {0}."
+  },
+  "12": {
+    "label": "AttackBackstab",
+    "en": "Backstab\nIncreases damage to enemies facing away by {0}",
+    "ru": "Удар в спину\nУвеличивает урон по врагам, повёрнутым к вам спиной, на {0}."
+  },
+  "13": {
+    "label": "AttackPrecisionShot",
+    "en": "Precision Shot\nIncreases headshot damage by {0}",
+    "ru": "Меткий выстрел\nУвеличивает урон от попаданий в голову на {0}."
+  },
+  "14": {
+    "label": "AttackArmorPenetration",
+    "en": "Armor Penetration\nDeals damage as if enemy's armor is {0} lower",
+    "ru": "Пробивание брони\nПри расчёте урона броня врага считается на {0} ниже."
+  },
+  "30": {
+    "label": "DefenseDamageCap",
+    "en": "Damage Cap\nProtects from taking more than {0} damage at once",
+    "ru": "Предел урона\nНе позволяет получить больше {0} урона за раз."
+  },
+  "31": {
+    "label": "DefenseOverheal",
+    "en": "Overheal\nAllows healing over your maximum health by {0}",
+    "ru": "Сверхисцеление\nПозволяет восстанавливать здоровье на {0} сверх максимума."
+  },
+  "33": {
+    "label": "DefenseShieldGuard",
+    "en": "Shield Guard\nReduces damage taken while holding a shield by {0}",
+    "ru": "Защита щитом\nСнижает получаемый урон на {0}, пока вы держите щит."
+  },
+  "34": {
+    "label": "DefenseLastStand",
+    "en": "Last Stand\nReduces damage taken when below 50% health by {0}",
+    "ru": "Последний рубеж\nСнижает получаемый урон на {0}, когда здоровье ниже 50%."
+  },
+  "35": {
+    "label": "DefenseMedicSpecialist",
+    "en": "Medic Specialist\nAllows instant revive ({0} cooldown). Also increases revive speed by 25%",
+    "ru": "Полевой медик\nПозволяет мгновенно оживлять союзников (время восстановления: {0}). Также ускоряет оживление на 25%."
+  },
+  "36": {
+    "label": "DefenseIronMuscle",
+    "en": "Iron Muscle\nIncreases melee damage reduction by {0} while holding strength weapons",
+    "ru": "Железные мышцы\nУвеличивает снижение урона от атак ближнего боя на {0}, пока вы держите оружие с силовыми перками."
+  },
+  "50": {
+    "label": "ElementalPurity",
+    "en": "Purity\nIncreases debuff resistance by {0}",
+    "ru": "Чистота\nУвеличивает сопротивление дебаффам на {0}."
+  },
+  "51": {
+    "label": "ElementalToxinAmplifier",
+    "en": "Toxin Amplifier\nIncreases damage to poisoned enemies by {0}",
+    "ru": "Усиление токсинов\nУвеличивает урон по отравленным врагам на {0}."
+  },
+  "53": {
+    "label": "ElementalPotionMaster",
+    "en": "Potion Master\nIncreases buff duration by {0}",
+    "ru": "Знаток зелий\nУвеличивает длительность баффов на {0}."
+  },
+  "54": {
+    "label": "ElementalKillMomentum",
+    "en": "Kill Momentum\nExtends active buffs on kill by {0}",
+    "ru": "Азарт убийства\nПри убийстве врага продлевает активные баффы на {0}."
+  },
+  "55": {
+    "label": "ElementalArcticWarrior",
+    "en": "Arctic Warrior\nIncreases ice resistance by {0} while holding ice weapons",
+    "ru": "Воин льда\nУвеличивает сопротивление заморозке на {0}, пока вы держите ледяное оружие."
+  },
+  "56": {
+    "label": "ElementalBlastproof",
+    "en": "Blastproof\nIncreases explosion resistance by {0} while holding explosive weapons",
+    "ru": "Взрывостойкость\nУвеличивает сопротивление взрывам на {0}, пока вы держите взрывное оружие."
+  },
+  "57": {
+    "label": "ElementalBiohazard",
+    "en": "Biohazard\nIncreases poison and debuff resistance by {0} while holding poison weapons",
+    "ru": "Биоугроза\nУвеличивает сопротивление яду и дебаффам на {0}, пока вы держите ядовитое оружие."
+  },
+  "70": {
+    "label": "AuraMythicHaste",
+    "en": "Mythic Haste\nReduces mythic charge cooldown by {0}",
+    "ru": "Мифическое ускорение\nСокращает время восстановления мифического заряда на {0}."
+  },
+  "71": {
+    "label": "AuraBloodlust",
+    "en": "Bloodlust\nWhen killing an enemy, restores {0} health",
+    "ru": "Жажда крови\nПри убийстве врага восстанавливает {0} здоровья."
+  },
+  "72": {
+    "label": "AuraCombatRush",
+    "en": "Combat Rush\nWhen healing, increases movement speed by {0} for 2 seconds",
+    "ru": "Боевой порыв\nКогда вы получаете исцеление, скорость передвижения увеличивается на {0} на 2 с."
+  },
+  "73": {
+    "label": "AuraBattleFrenzy",
+    "en": "Battle Frenzy\nWhen attacking an enemy, increases movement speed by {0} for 1 second",
+    "ru": "Боевая ярость\nКогда вы атакуете врага, скорость передвижения увеличивается на {0} на 1 с."
+  },
+  "74": {
+    "label": "AuraKillingSpree",
+    "en": "Killing Spree\nWhen killing an enemy, increases movement speed by {0} for 3 seconds",
+    "ru": "Серия убийств\nПри убийстве врага увеличивает скорость передвижения на {0} на 3 с."
+  },
+  "75": {
+    "label": "AuraNaniteSurge",
+    "en": "Nanite Surge\nIncreases exo perk effectiveness by {0}",
+    "ru": "Нанитный всплеск\nПовышает эффективность перков EXO на {0}."
+  },
+  "76": {
+    "label": "AuraSlipstream",
+    "en": "Slipstream\nIncreases movement speed by {0} while holding slowing weapons",
+    "ru": "Восходящий поток\nУвеличивает скорость передвижения на {0}, пока вы держите оружие с замедлением."
+  },
+  "90": {
+    "label": "LuckyGoldRush",
+    "en": "Gold Rush\nIncreases chance for enemy loot drop by {0} (party perk)",
+    "ru": "Золотая лихорадка\nПовышает шанс выпадения добычи с врагов на {0} (групповой перк)."
+  },
+  "91": {
+    "label": "LuckyWeaponFinder",
+    "en": "Weapon Finder\nWhen finding a weapon or equippable, gives {0} chance to increase weapon tier by 1 (cannot exceed maximum)",
+    "ru": "Поиск оружия\nПри находке оружия или предмета экипировки даёт шанс {0} повысить тир оружия на 1, но не выше максимального."
+  },
+  "92": {
+    "label": "LuckyAttackDelay",
+    "en": "Attack Delay\n{0} chance to delay an enemy's next melee attack (party perk)",
+    "ru": "Задержка атаки\nДаёт шанс {0} отсрочить следующую атаку врага в ближнем бою (групповой перк)."
+  },
+  "93": {
+    "label": "LuckyAgility",
+    "en": "Agility\n{0} chance to nullify damage while holding crit weapons",
+    "ru": "Ловкость\nДаёт шанс {0} полностью избежать урона, пока вы держите оружие с перком критического удара."
+  },
+  "94": {
+    "label": "LuckyElementBoost",
+    "en": "Element Boost\nIncreases element activation chance by {0} percentage points",
+    "ru": "Усиление стихий\nПовышает шанс срабатывания стихии на {0} п. п."
+  },
+  "95": {
+    "label": "LuckyRiposte",
+    "en": "Riposte\n{0} chance to knock back attackers when hit",
+    "ru": "Контрудар\nДаёт шанс {0} отбросить нападающего при получении удара."
+  },
+  "96": {
+    "label": "LuckyImbuedStrength",
+    "en": "Imbued Strength\nIncreases weapon perk activation chance by {0} percentage points",
+    "ru": "Шанс срабатывания перков\nПовышает шанс срабатывания перков оружия на {0} п. п."
+  }
+}

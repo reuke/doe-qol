@@ -1,0 +1,177 @@
+{
+  "10": {
+    "label": "AttackPower",
+    "en": "Increases damage by 5-35%",
+    "ru": "Увеличивает урон на 5–35%."
+  },
+  "11": {
+    "label": "AttackCritical",
+    "en": "Gives 20-32% chance to critically strike for 300% damage",
+    "ru": "Даёт шанс 20–32% нанести критический удар с уроном 300% от исходного."
+  },
+  "20": {
+    "label": "EnemyShatter",
+    "en": "Increases damage by 5-35% to undead enemies",
+    "ru": "Увеличивает урон по нежити на 5–35%."
+  },
+  "21": {
+    "label": "EnemyVanquish",
+    "en": "Increases damage by 5-35% to monsters",
+    "ru": "Увеличивает урон по монстрам на 5–35%."
+  },
+  "22": {
+    "label": "EnemyExterminate",
+    "en": "Increases damage by 5-35% to critters",
+    "ru": "Увеличивает урон по зверькам на 5–35%."
+  },
+  "23": {
+    "label": "EnemyBanish",
+    "en": "Increases damage by 5-35% to sorcerer enemies",
+    "ru": "Увеличивает урон по колдунам на 5–35%."
+  },
+  "24": {
+    "label": "EnemyDismantle",
+    "en": "Increases damage by 5-35% to elemental enemies",
+    "ru": "Увеличивает урон по элементалям на 5–35%."
+  },
+  "25": {
+    "label": "EnemyElite",
+    "en": "Increases damage by 5-35% to elite enemies",
+    "ru": "Увеличивает урон по элитным врагам на 5–35%."
+  },
+  "40": {
+    "label": "SwordVampire",
+    "en": "Gives 20-32% chance to heal 25% of player health",
+    "ru": "Даёт шанс 20–32% восстановить 25% здоровья игрока."
+  },
+  "41": {
+    "label": "SwordSpire",
+    "en": "Allows sword to be thrown",
+    "ru": "Позволяет метать меч."
+  },
+  "42": {
+    "label": "SwordPierce",
+    "en": "Increases damage by 50%",
+    "ru": "Увеличивает урон на 50%."
+  },
+  "50": {
+    "label": "AxeDistance",
+    "en": "Increases throwing range by 10-70%",
+    "ru": "Увеличивает дальность метания на 10–70%."
+  },
+  "51": {
+    "label": "AxeMight",
+    "en": "Increases throwing damage by 5-35%",
+    "ru": "Увеличивает урон при метании на 5–35%."
+  },
+  "52": {
+    "label": "AxeExplode",
+    "en": "Gives 20-32% chance to explode for 200% damage",
+    "ru": "Даёт шанс 20–32% вызвать взрыв с уроном 200% от исходного."
+  },
+  "60": {
+    "label": "HammerDistance",
+    "en": "Increases throwing range by 10-70%",
+    "ru": "Увеличивает дальность метания на 10–70%."
+  },
+  "61": {
+    "label": "HammerSlow",
+    "en": "Gives 20-32% chance to slow enemy",
+    "ru": "Даёт шанс 20–32% замедлить врага."
+  },
+  "62": {
+    "label": "HammerSmash",
+    "en": "Gives 20-32% chance to explode for 200% damage",
+    "ru": "Даёт шанс 20–32% вызвать взрыв с уроном 200% от исходного."
+  },
+  "70": {
+    "label": "DaggerDistance",
+    "en": "Increases throwing range by 10-70%",
+    "ru": "Увеличивает дальность метания на 10–70%."
+  },
+  "71": {
+    "label": "DaggerVampire",
+    "en": "Gives 20-32% chance to heal 25% of player health",
+    "ru": "Даёт шанс 20–32% восстановить 25% здоровья игрока."
+  },
+  "72": {
+    "label": "DaggerPoison",
+    "en": "Gives 20-32% chance to poison enemy",
+    "ru": "Даёт шанс 20–32% отравить врага."
+  },
+  "80": {
+    "label": "BowFarshot",
+    "en": "Increases shooting range by 10-70%",
+    "ru": "Увеличивает дальность стрельбы на 10–70%."
+  },
+  "81": {
+    "label": "BowSlow",
+    "en": "Gives 20-32% chance to slow enemy",
+    "ru": "Даёт шанс 20–32% замедлить врага."
+  },
+  "90": {
+    "label": "CrossbowSlow",
+    "en": "Gives 20-32% chance to slow enemy",
+    "ru": "Даёт шанс 20–32% замедлить врага."
+  },
+  "91": {
+    "label": "CrossbowReload",
+    "en": "Gives 1-7 extra shots per reload",
+    "ru": "Позволяет сделать на 1–7 выстрелов больше между перезарядками."
+  },
+  "100": {
+    "label": "ShieldKnockback",
+    "en": "Increases shield knockback by 10-70%",
+    "ru": "Увеличивает отбрасывание щитом на 10–70%."
+  },
+  "101": {
+    "label": "ShieldAbsorb",
+    "en": "Heals 4-29% of player health when blocking",
+    "ru": "При блокировании восстанавливает 4–29% здоровья игрока."
+  },
+  "110": {
+    "label": "LongSwordKnockback",
+    "en": "Increases knockback by 10-70%",
+    "ru": "Увеличивает отбрасывание на 10–70%."
+  },
+  "111": {
+    "label": "LongSwordVampire",
+    "en": "Gives 20-32% chance to heal 25% of player health",
+    "ru": "Даёт шанс 20–32% восстановить 25% здоровья игрока."
+  },
+  "112": {
+    "label": "LongSwordSmash",
+    "en": "Attacks cannot be blocked",
+    "ru": "Атаки нельзя заблокировать."
+  },
+  "113": {
+    "label": "LongSwordPierce",
+    "en": "Increases damage by 50%",
+    "ru": "Увеличивает урон на 50%."
+  },
+  "130": {
+    "label": "SpearDistance",
+    "en": "Increases throwing range by 10-70%",
+    "ru": "Увеличивает дальность метания на 10–70%."
+  },
+  "131": {
+    "label": "SpearMight",
+    "en": "Increases throwing damage by 5-35%",
+    "ru": "Увеличивает урон при метании на 5–35%."
+  },
+  "132": {
+    "label": "SpearExplode",
+    "en": "Gives 20-32% chance to explode for 200% damage",
+    "ru": "Даёт шанс 20–32% вызвать взрыв с уроном 200% от исходного."
+  },
+  "140": {
+    "label": "SpectralAttack",
+    "en": "Gives 20-32% chance to deal random 25-75% damage after a delay",
+    "ru": "Даёт шанс 20–32% нанести с задержкой случайный урон в размере 25–75% от исходного."
+  },
+  "141": {
+    "label": "UndeadFortune",
+    "en": "Gives 10-16% chance to plunder gold on hit",
+    "ru": "Даёт шанс 10–16% добыть золото при попадании."
+  }
+}

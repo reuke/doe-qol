@@ -1,0 +1,157 @@
+{
+  "840": {
+    "label": "Critical",
+    "en": "Ranks 1–5 (without ring amplification):\nChance: 20% / 25% / 30% / 35% / 40%\nCritical damage multiplier: ×1.4 / ×1.8 / ×2.2 / ×2.6 / ×3\nCost of each rank (EXO Points): 2 / 2 / 5 / 5 / 7",
+    "ru": "Ранги 1–5 (без усиления колец):\nШанс: 20% / 25% / 30% / 35% / 40%\nМножитель урона крита: ×1,4 / ×1,8 / ×2,2 / ×2,6 / ×3\nЦена каждого ранга (очки EXO): 2 / 2 / 5 / 5 / 7"
+  },
+  "845": {
+    "label": "Distance",
+    "en": "Ranks 1–5 (without ring amplification):\nThrow-assist search-range bonus: +10% / +20% / +30% / +40% / +50%\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nДальность поиска цели при броске: +10% / +20% / +30% / +40% / +50%\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "850": {
+    "label": "Farshot",
+    "en": "Ranks 1–5 (without ring amplification):\nLaunch-speed bonus: +10% / +20% / +30% / +40% / +50%\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nБонус начальной скорости снаряда: +10% / +20% / +30% / +40% / +50%\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "855": {
+    "label": "Impale",
+    "en": "Ranks 1–5 (without ring amplification):\nChance: 20% / 25% / 30% / 35% / 40%\nCritical damage multiplier: ×1.4 / ×1.8 / ×2.2 / ×2.6 / ×3\nCost of each rank (EXO Points): 2 / 2 / 5 / 5 / 7",
+    "ru": "Ранги 1–5 (без усиления колец):\nШанс: 20% / 25% / 30% / 35% / 40%\nМножитель урона крита: ×1,4 / ×1,8 / ×2,2 / ×2,6 / ×3\nЦена каждого ранга (очки EXO): 2 / 2 / 5 / 5 / 7"
+  },
+  "860": {
+    "label": "Knockback",
+    "en": "Ranks 1–5 (without ring amplification):\nKnockback force bonus: +20% / +40% / +60% / +80% / +100%\nCost of each rank (EXO Points): 2 / 2 / 4 / 4 / 6",
+    "ru": "Ранги 1–5 (без усиления колец):\nБонус силы толчка: +20% / +40% / +60% / +80% / +100%\nЦена каждого ранга (очки EXO): 2 / 2 / 4 / 4 / 6"
+  },
+  "865": {
+    "label": "Might",
+    "en": "Ranks 1–5 (without ring amplification):\nThrown-weapon damage bonus: +20% / +40% / +60% / +80% / +100%\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nБонус урона брошенного оружия: +20% / +40% / +60% / +80% / +100%\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "870": {
+    "label": "Pierce",
+    "en": "Ranks 1–5 (without ring amplification):\nHeld-stab damage bonus: +20% / +40% / +60% / +80% / +100%\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nБонус урона укола удерживаемым оружием: +20% / +40% / +60% / +80% / +100%\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "875": {
+    "label": "Power",
+    "en": "Ranks 1–5 (without ring amplification):\nMelee-weapon damage bonus: +10% / +20% / +30% / +40% / +50%\nCost of each rank (EXO Points): 2 / 2 / 4 / 4 / 6",
+    "ru": "Ранги 1–5 (без усиления колец):\nБонус урона ближнего оружия: +10% / +20% / +30% / +40% / +50%\nЦена каждого ранга (очки EXO): 2 / 2 / 4 / 4 / 6"
+  },
+  "880": {
+    "label": "Pullback",
+    "en": "Ranks 1–5 (without ring amplification):\nDamage bonus for qualifying ranged attacks: +10% / +20% / +30% / +40% / +50%\nCost of each rank (EXO Points): 2 / 2 / 4 / 4 / 6",
+    "ru": "Ранги 1–5 (без усиления колец):\nБонус урона подходящих дальних атак: +10% / +20% / +30% / +40% / +50%\nЦена каждого ранга (очки EXO): 2 / 2 / 4 / 4 / 6"
+  },
+  "890": {
+    "label": "Antidote",
+    "en": "Ranks 1–5 (without ring amplification):\nPoison damage reduction: 20% / 35% / 50% / 65% / 80%\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nСнижение урона яда: 20% / 35% / 50% / 65% / 80%\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "895": {
+    "label": "Armor",
+    "en": "Ranks 1–5 (without ring amplification):\nMelee-damage reduction: 10% / 20% / 30% / 40% / 50%\nCost of each rank (EXO Points): 2 / 2 / 4 / 4 / 6",
+    "ru": "Ранги 1–5 (без усиления колец):\nСнижение урона ближних атак: 10% / 20% / 30% / 40% / 50%\nЦена каждого ранга (очки EXO): 2 / 2 / 4 / 4 / 6"
+  },
+  "900": {
+    "label": "Blast",
+    "en": "Ranks 1–5 (without ring amplification):\nFire-damage reduction: 20% / 35% / 50% / 65% / 80%\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nСнижение огненного урона: 20% / 35% / 50% / 65% / 80%\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "905": {
+    "label": "Dispel",
+    "en": "Ranks 1–5 (without ring amplification):\nMagic-damage reduction: 10% / 20% / 30% / 40% / 50%\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nСнижение магического урона: 10% / 20% / 30% / 40% / 50%\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "910": {
+    "label": "Heal",
+    "en": "Ranks 1–5 (without ring amplification):\nPotion-healing bonus: +20% / +35% / +50% / +65% / +80%\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nБонус лечения от зелий: +20% / +35% / +50% / +65% / +80%\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "915": {
+    "label": "Resilience",
+    "en": "Ranks 1–5 (without ring amplification):\nLast Chance duration bonus: +10% / +20% / +30% / +40% / +50%\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nБонус длительности «Последнего шанса»: +10% / +20% / +30% / +40% / +50%\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "920": {
+    "label": "Ricochet",
+    "en": "Ranks 1–5 (without ring amplification):\nProjectile-damage reduction: 10% / 20% / 30% / 40% / 50%\nCost of each rank (EXO Points): 2 / 2 / 4 / 4 / 6",
+    "ru": "Ранги 1–5 (без усиления колец):\nСнижение урона снарядного типа: 10% / 20% / 30% / 40% / 50%\nЦена каждого ранга (очки EXO): 2 / 2 / 4 / 4 / 6"
+  },
+  "925": {
+    "label": "Vitality",
+    "en": "Ranks 1–5 (without ring amplification):\nCalculated time to restore 1 health point: 10 s / 6.667 s / 5 s / 4 s / 3.333 s\nCost of each rank (EXO Points): 2 / 2 / 5 / 5 / 7",
+    "ru": "Ранги 1–5 (без усиления колец):\nРасчётное время восстановления 1 ед. здоровья: 10 с / 6,667 с / 5 с / 4 с / 3,333 с\nЦена каждого ранга (очки EXO): 2 / 2 / 5 / 5 / 7"
+  },
+  "930": {
+    "label": "Absorb",
+    "en": "Ranks 1–5 (without ring amplification):\nFall-damage reduction: 20% / 35% / 50% / 65% / 80%\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nСнижение урона от падения: 20% / 35% / 50% / 65% / 80%\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "940": {
+    "label": "Endurance",
+    "en": "Ranks 1–5 (without ring amplification):\nSlowdown reduction: 20% / 30% / 40% / 50% / 60%\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nОслабление замедления: 20% / 30% / 40% / 50% / 60%\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "945": {
+    "label": "Haste",
+    "en": "Ranks 1–5 (without ring amplification):\nListed speed bonus: +10% / +20% / +30% / +40% / +50%\nActual speed gain without other bonuses: +0% / +8% / +17% / +26% / +35%\nCost of each rank (EXO Points): 2 / 2 / 5 / 5 / 7",
+    "ru": "Ранги 1–5 (без усиления колец):\nЗаявленный бонус скорости: +10% / +20% / +30% / +40% / +50%\nПрирост без других ускорений: +0% / +8% / +17% / +26% / +35%\nЦена каждого ранга (очки EXO): 2 / 2 / 5 / 5 / 7"
+  },
+  "950": {
+    "label": "Jump",
+    "en": "Ranks 1–5 (without ring amplification):\nJump-height bonus: +10% / +20% / +30% / +40% / +50%\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nБонус высоты прыжка: +10% / +20% / +30% / +40% / +50%\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "955": {
+    "label": "Leap",
+    "en": "Ranks 1–5 (without ring amplification):\nAirborne speed bonus: +10% / +20% / +30% / +40% / +50%\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nБонус скорости в воздухе: +10% / +20% / +30% / +40% / +50%\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "975": {
+    "label": "Fortune",
+    "en": "Ranks 1–5 (without ring amplification):\nFinal gold reward bonus: +4% / +8% / +12% / +16% / +20%\nCost of each rank (EXO Points): 2 / 2 / 4 / 4 / 6",
+    "ru": "Ранги 1–5 (без усиления колец):\nБонус итоговой награды золотом: +4% / +8% / +12% / +16% / +20%\nЦена каждого ранга (очки EXO): 2 / 2 / 4 / 4 / 6"
+  },
+  "985": {
+    "label": "Mystify",
+    "en": "Ranks 1–5 (without ring amplification):\nIncrease in maximum aiming spread: +11° / +12° / +13° / +14° / +15°\nCost of each rank (EXO Points): 2 / 2 / 4 / 4 / 6",
+    "ru": "Ранги 1–5 (без усиления колец):\nПрибавка к максимальному разбросу: +11° / +12° / +13° / +14° / +15°\nЦена каждого ранга (очки EXO): 2 / 2 / 4 / 4 / 6"
+  },
+  "1000": {
+    "label": "Stillness",
+    "en": "Ranks 1–5 (without ring amplification):\nCalculated time to restore 1 health point: 5 s / 4 s / 3.333 s / 2.857 s / 2.5 s\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nРасчётное время восстановления 1 ед. здоровья: 5 с / 4 с / 3,333 с / 2,857 с / 2,5 с\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "1005": {
+    "label": "Grounded",
+    "en": "Ranks 1–5 (without ring amplification):\nNewly blocked attacks (earlier ranks still apply):\n1: Jumps by Small Spiders and Blobs\n2: Lunges and jumps by Skeleton Minions and Crypt skeletons\n3: Lunges and jumps by Skeleton Warriors\n4: Leaping horn attacks by Imp Minions\n5: Forward rolls by Kamikaze Imps\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nНовые блокируемые атаки (предыдущие ранги сохраняются):\n1: Прыжки малых пауков и слизней\n2: Рывки и прыжки скелетов-приспешников и скелетов крипты\n3: Рывки и прыжки скелетов-воинов\n4: Прыжки с ударом рогами у импов-приспешников\n5: Перекаты импов-камикадзе\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "1010": {
+    "label": "Gemini",
+    "en": "Ranks 1–5 (without ring amplification):\nEnergy after inserting a gem: 6 energy / 7 energy / 8 energy / 9 energy / 10 energy\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nЗапас энергии после вставки камня: 6 ед. энергии / 7 ед. энергии / 8 ед. энергии / 9 ед. энергии / 10 ед. энергии\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "1015": {
+    "label": "Unburdened",
+    "en": "Ranks 1–5 (without ring amplification):\nNew consumable types (+1 item of each type; earlier ranks still apply):\n1: Large and Small Health Potions\n2: Quad Damage and Invisibility Potions\n3: Haste Potions\n4: Bombs and Ice Potions\n5: Resurrect Potions\nCost of each rank (EXO Points): 2 / 2 / 4 / 4 / 6",
+    "ru": "Ранги 1–5 (без усиления колец):\nНовые типы расходников (+1 предмет каждого типа; предыдущие ранги сохраняются):\n1: Большие и малые зелья здоровья\n2: Зелья четырёхкратного урона и невидимости\n3: Зелья ускорения\n4: Бомбы и ледяные зелья\n5: Зелья воскрешения\nЦена каждого ранга (очки EXO): 2 / 2 / 4 / 4 / 6"
+  },
+  "1020": {
+    "label": "Antifreeze",
+    "en": "Ranks 1–5 (without ring amplification):\nFreeze-duration reduction: 10% / 20% / 30% / 40% / 50%\nCost of each rank (EXO Points): 2 / 2 / 4 / 4 / 6",
+    "ru": "Ранги 1–5 (без усиления колец):\nСокращение длительности заморозки: 10% / 20% / 30% / 40% / 50%\nЦена каждого ранга (очки EXO): 2 / 2 / 4 / 4 / 6"
+  },
+  "1025": {
+    "label": "Sonic Veil",
+    "en": "Ranks 1–5 (without ring amplification):\nMinimum time between attacks: 4.5 s / 5.625 s / 6.75 s / 7.875 s / 9 s\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nМинимальная пауза между атаками: 4,5 с / 5,625 с / 6,75 с / 7,875 с / 9 с\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+  },
+  "1030": {
+    "label": "Juggernaut",
+    "en": "Ranks 1–5 (without ring amplification):\nListed speed bonus: +0% / +5% / +10% / +15% / +20%\nActual speed gain without other bonuses: +0% / +0% / +0% / +3.5% / +8%\nCost of each rank (EXO Points): 3 / 3 / 6 / 6 / 9",
+    "ru": "Ранги 1–5 (без усиления колец):\nЗаявленный бонус скорости: +0% / +5% / +10% / +15% / +20%\nПрирост без других ускорений: +0% / +0% / +0% / +3,5% / +8%\nЦена каждого ранга (очки EXO): 3 / 3 / 6 / 6 / 9"
+  }
+}

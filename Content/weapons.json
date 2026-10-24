@@ -1,0 +1,281 @@
+{
+  "type:1": {
+    "label": "Shield",
+    "en": "A second hand does not by itself double a shield's physical damage. Blocking, a forward bash and the mythic shield's ability are separate actions with different conditions.\n\nThe Shield Guard ring effect only requires a shield in your hand; the shield need not block the hit. Switching to another weapon you brought can therefore deactivate that bonus, even if the shield is still in your loadout.",
+    "ru": "Вторая рука сама по себе не удваивает физический урон щита. Блокирование, таран вперёд и способность мифического щита — разные действия с разными условиями.\n\nДля кольцевой «Защиты щитом» достаточно держать щит в руке; блокировать им удар не нужно. Поэтому переключение на другое взятое оружие может отключить бонус, даже если щит остаётся в вашем комплекте.",
+    "briefEn": "Blocking and bashing are separate; no two-hand damage doubling",
+    "briefRu": "Блок и таран — разные действия; вторая рука не удваивает урон"
+  },
+  "type:2": {
+    "label": "Axe",
+    "en": "Holding the axe in both hands gives ×2 physical hit damage. Other applicable damage bonuses multiply with it: a ×2 grip bonus and +20% damage give ×2.4 before hit-zone and other target modifiers.\n\nLetting go removes the grip bonus; a thrown axe does not keep it. Bringing your other hand close is not enough: you must actually grab the weapon. The mythic axe's spin is calculated separately and does not receive this ×2 bonus.",
+    "ru": "Хват топора двумя руками даёт ×2 к физическому урону удара. Другие действующие бонусы перемножаются с ним: ×2 от хвата и +20% урона дают ×2,4 до учёта зоны и остальных правил цели.\n\nПри отпускании бонус хвата снимается; брошенный топор его не сохраняет. Просто поднести вторую руку недостаточно — нужно захватить оружие. Вращение мифического топора рассчитывается отдельно и этот бонус ×2 не получает.",
+    "briefEn": "Two-handed physical hit ×2",
+    "briefRu": "Физический удар двумя руками ×2"
+  },
+  "type:3": {
+    "label": "Sword",
+    "en": "An ordinary sword has no separate ×2 damage bonus from using a second hand. A stab is more than touching the enemy with the tip: the game also checks movement and whether the blade can enter the target.\n\nYou can throw a sword without Throwable. That perk adds target selection and throw assistance; it is not needed just to release the sword. On a valid hit, criticals and hit-zone bonuses apply as separate damage multipliers.",
+    "ru": "У обычного меча нет отдельного бонуса ×2 к урону от второй руки. Укол — не просто касание остриём: игра также проверяет движение и возможность втыкания клинка.\n\nБросить меч можно и без «Метательного оружия». Перк добавляет выбор цели и помощь при броске; чтобы просто выпустить меч, он не нужен. При засчитанном попадании крит и бонус зоны применяются как отдельные множители урона.",
+    "briefEn": "No extra ×2 damage from a second hand",
+    "briefRu": "Вторая рука не даёт отдельного ×2 к урону"
+  },
+  "type:4": {
+    "label": "Dagger",
+    "en": "Touching an enemy with the tip is not always a stab: movement, impact and whether the blade can enter the target are checked too. A second hand does not double dagger damage.\n\nA headshot grants a hit-zone bonus, not an automatic critical. Applicable damage bonuses multiply: +20% damage and a ×3 zone give ×3.6 before other target rules. The mythic ghost daggers use a separate damage calculation from the physical blade.",
+    "ru": "Касание остриём не всегда считается уколом: проверяются движение, импульс и возможность втыкания клинка. Вторая рука не удваивает урон кинжала.\n\nПопадание в голову даёт бонус зоны, а не автоматический крит. Действующие бонусы урона перемножаются: +20% урона и зона ×3 дают ×3,6 до остальных правил цели. Призрачные кинжалы мифической способности рассчитываются отдельно от физического клинка.",
+    "briefEn": "Stab admission matters; no two-hand damage doubling",
+    "briefRu": "Важен допуск укола; вторая рука не удваивает урон"
+  },
+  "type:5": {
+    "label": "Spear",
+    "en": "A two-handed grip gives ×2 physical hit damage. Other applicable bonuses multiply with it: ×2 from the grip and +20% damage give ×2.4 before the hit zone. Letting go removes the grip bonus.\n\nA held thrust and a throw benefit from different EXO perks. Pierce requires a registered stab with the spear held; Might requires an assisted throw. They occupy the same arm EXO slot, so you cannot select both. The mythic ability's projectiles are a separate attack.",
+    "ru": "Двуручный хват даёт ×2 к физическому урону удара. Другие действующие бонусы перемножаются с ним: ×2 от хвата и +20% урона дают ×2,4 до учёта зоны. При отпускании бонус хвата снимается.\n\nУкол из руки и бросок усиливаются разными EXO. «Укол» требует засчитанного укола копьём в руке; «Мощь» — броска с помощью наведения. Они занимают одну область EXO рук; выбрать оба нельзя. Снаряды мифической способности — отдельная атака.",
+    "briefEn": "Two-handed physical hit ×2; grip bonus ends on throw",
+    "briefRu": "Физический удар двумя руками ×2; при броске бонус хвата снят"
+  },
+  "type:6": {
+    "label": "Bow",
+    "en": "Drawing the bow farther increases launch speed, not damage in direct proportion. A weak shot can fail to register a damaging stab, so minimal draw does not guarantee full damage.\n\nA headshot is not an automatic critical. The critical and hit-zone multipliers are separate: a ×3 critical and a ×3 zone give ×9 before other modifiers. Bow arrows follow different collision rules from crossbow bolts, which do not receive all the same ring bonuses.\n\nAn ordinary arrow keeps the effect chosen when prepared; weapon critical, intrinsic element and Slow are not rolled again on impact. EXO critical is separate.",
+    "ru": "Большее натяжение повышает скорость стрелы, а не увеличивает урон в той же пропорции. Слабый выстрел может не засчитаться как укол с уроном, поэтому минимальное натяжение не гарантирует полный урон.\n\nПопадание в голову — не автоматический крит. Множители крита и зоны независимы: крит ×3 и зона ×3 дают ×9 до остальных поправок. У стрел лука и арбалетных болтов разные правила попадания; на болты действуют не все те же бонусы колец.\n\nОбычная стрела сохраняет эффект, выбранный при подготовке: оружейный крит, стихия и замедление на попадании заново не разыгрываются. Крит EXO — отдельно.",
+    "briefEn": "Draw controls arrow speed; headshots and criticals differ",
+    "briefRu": "Натяжение меняет скорость; попадание в голову и крит различаются"
+  },
+  "type:10": {
+    "label": "Blunt",
+    "en": "",
+    "ru": ""
+  },
+  "type:14": {
+    "label": "Staff",
+    "en": "A two-handed grip gives ×2 physical staff damage, not spell damage. Other applicable physical bonuses multiply with the grip bonus; spells follow their own rules.\n\nEnergy cost depends on the staff's mode. One trigger hold is not always one use: a healing beam can spend energy repeatedly, while Shockwave costs 1 energy per released wave, not per enemy. A new Power Gem replaces the energy left in the staff rather than adding to it.",
+    "ru": "Двуручный хват даёт ×2 к физическому урону посоха, не к заклинаниям. Другие действующие бонусы физического урона перемножаются с бонусом хвата; магия работает по своим правилам.\n\nРасход энергии зависит от режима. Одно удержание курка не всегда равно одному применению: лечебный луч тратит энергию повторно, а ударная волна расходует 1 ед. энергии за выпуск, не за врага. Новый камень силы заменяет остаток энергии, а не прибавляется к нему.",
+    "briefEn": "Two-handed physical hit ×2; spells use separate rules",
+    "briefRu": "Физический удар двумя руками ×2; у магии свои правила"
+  },
+  "type:16": {
+    "label": "SoulStaff",
+    "en": "",
+    "ru": ""
+  },
+  "type:17": {
+    "label": "KineticStaff",
+    "en": "",
+    "ru": ""
+  },
+  "type:20": {
+    "label": "Crossbow",
+    "en": "A bolt keeps the damage calculated for the crossbow that fired it. Switching to another weapon you brought does not transfer that weapon's perks to the bolt.\n\nUnlike bow arrows, direct bolt hits do not receive Backstab, Precision Shot or Armor Penetration ring bonuses. Normal hit-zone damage still applies: a head can have its own multiplier, separate from weapon or EXO criticals. For example, a ×3 critical and a ×3 zone give ×9 before other target modifiers.\n\nAn ordinary bolt keeps its effect from loading, including automatic loading. Shooting and impact do not reroll that weapon effect; EXO critical is checked separately at launch.",
+    "ru": "Болт сохраняет урон, рассчитанный для выпустившего его арбалета. Переключение на другое взятое оружие не передаёт болту его перки.\n\nВ отличие от стрел лука, прямые попадания болтов не получают кольцевые бонусы «Удара в спину», «Меткого выстрела» и «Пробивания брони». Обычный множитель зоны сохраняется: у головы может быть свой бонус, отдельный от критов оружия и EXO. Например, крит ×3 и зона ×3 дают ×9 до остальных поправок цели.\n\nОбычный болт сохраняет эффект с момента зарядки, в том числе автоматической. Выстрел и попадание не повторяют эту оружейную проверку; крит EXO проверяется отдельно при выстреле.",
+    "briefEn": "Bolt bonuses differ from bow arrows",
+    "briefRu": "Бонусы болтов отличаются от бонусов стрел лука"
+  },
+  "type:21": {
+    "label": "Longsword",
+    "en": "A two-handed grip gives ×2 physical hit damage. Other applicable damage bonuses multiply with it: ×2 from the grip and +20% damage give ×2.4 before hit-zone and other target modifiers.\n\nSeveral longsword perks also require both hands to activate; this is separate from the grip's damage bonus. Letting go removes that bonus. The mythic geysers use their own calculation and are not doubled by a two-handed grip.",
+    "ru": "Двуручный хват даёт ×2 к физическому урону удара. Другие действующие бонусы перемножаются с ним: ×2 от хвата и +20% урона дают ×2,4 до учёта зоны и остальных правил цели.\n\nНекоторые перки двуручного меча тоже требуют двух рук для срабатывания — это отдельное условие, не сам бонус урона от хвата. При отпускании бонус снимается. Мифические гейзеры рассчитываются по своим правилам; двуручный хват их урон не удваивает.",
+    "briefEn": "Two-handed physical hit ×2",
+    "briefRu": "Физический удар двумя руками ×2"
+  },
+  "type:22": {
+    "label": "LongAxe",
+    "en": "",
+    "ru": ""
+  },
+  "type:23": {
+    "label": "Hammer",
+    "en": "A two-handed grip gives ×2 physical hit damage. Other applicable bonuses multiply with it: ×2 from the grip and +20% damage give ×2.4 before the hit zone. Letting go removes the grip bonus; a thrown hammer does not keep it.\n\nA physical strike and the mythic blast are separate sources of damage. The grip bonus does not double the mythic blast.",
+    "ru": "Двуручный хват даёт ×2 к физическому урону удара. Другие действующие бонусы перемножаются с ним: ×2 от хвата и +20% урона дают ×2,4 до учёта зоны. При отпускании бонус снимается; брошенный молот его не сохраняет.\n\nФизический удар и мифический взрыв — отдельные источники урона. Бонус хвата не удваивает мифический взрыв.",
+    "briefEn": "Two-handed physical hit ×2; grip bonus ends on throw",
+    "briefRu": "Физический удар двумя руками ×2; при броске бонус хвата снят"
+  },
+  "type:24": {
+    "label": "CryptHammer",
+    "en": "",
+    "ru": ""
+  },
+  "type:25": {
+    "label": "SkullDagger",
+    "en": "",
+    "ru": ""
+  },
+  "type:26": {
+    "label": "GravelightBow",
+    "en": "",
+    "ru": ""
+  },
+  "type:119": {
+    "label": "TorchStaff",
+    "en": "",
+    "ru": ""
+  },
+  "Staff_Pull_Gen1": {
+    "label": "Staff_Pull_Gen1",
+    "en": "The beam can hold a captured target for up to 7 s. Normal completion costs 1 energy for the whole use, not 1 energy per second. Some enemies resist the control, and the staff does not guarantee that its target survives.\n\nA two-handed grip gives ×2 physical hit damage, not stronger magic. Other applicable physical bonuses multiply with the grip bonus; they do not automatically increase the gravity spell's effect on every target.",
+    "ru": "Луч может удерживать захваченную цель до 7 с. При обычном завершении расходуется 1 ед. энергии за всё применение, не по 1 ед. в секунду. Некоторые враги сопротивляются контролю; рассчитывать, что посох всегда оставит цель в живых, нельзя.\n\nДвуручный хват даёт ×2 к физическому урону удара, не усиливает магию. Другие действующие физические бонусы перемножаются с бонусом хвата, но автоматически на гравитационное заклинание не переносятся.",
+    "briefEn": "Up to 7 s control; normally 1 energy per use",
+    "briefRu": "Удержание до 7 с; обычно 1 ед. энергии за применение"
+  },
+  "KineticStaff_Push": {
+    "label": "KineticStaff_Push",
+    "en": "",
+    "ru": ""
+  },
+  "KineticStaff_Ice": {
+    "label": "KineticStaff_Ice",
+    "en": "",
+    "ru": ""
+  },
+  "KineticStaff_Shockwave": {
+    "label": "KineticStaff_Shockwave",
+    "en": "",
+    "ru": ""
+  },
+  "KineticStaff_Pull": {
+    "label": "KineticStaff_Pull",
+    "en": "",
+    "ru": ""
+  },
+  "KineticStaff_Heal": {
+    "label": "KineticStaff_Heal",
+    "en": "",
+    "ru": ""
+  },
+  "KineticStaff_Slow": {
+    "label": "KineticStaff_Slow",
+    "en": "",
+    "ru": ""
+  },
+  "Staff_Heal_Gen1": {
+    "label": "Staff_Heal_Gen1",
+    "en": "Healing repeats while you keep the beam on a valid target, costing 1 energy each time. One trigger hold is not one use. A normal healing tick starts at 2 health points before other modifiers and limits. The normal player maximum is 12 health points, so that is about 16.7%, not 2%.\n\nEXO Heal does not increase this healing. Overheal raises the recipient's health ceiling; Half Power Potions can reduce the heal. A two-handed grip doubles physical hit damage, not healing.",
+    "ru": "Лечение повторяется, пока вы удерживаете луч на подходящей цели, и каждый раз тратит 1 ед. энергии. Одно удержание курка — не одно применение. Базовая порция лечения — 2 ед. здоровья до остальных поправок и ограничений. Обычный максимум игрока — 12 ед., поэтому это примерно 16,7%, не 2%.\n\nEXO «Исцеление» это лечение не усиливает. «Сверхисцеление» повышает предел здоровья получателя, а «Зелья вдвое слабее» уменьшают лечение. Двуручный хват удваивает физический урон удара, не лечение.",
+    "briefEn": "2 HP base healing; 1 energy per healing tick",
+    "briefRu": "Базовое лечение 2 HP; 1 ед. энергии за лечебный тик"
+  },
+  "Staff_Slow_Gen1": {
+    "label": "Staff_Slow_Gen1",
+    "en": "Applies Slowing as a spell, not through the weapon perk's random proc. Some enemies cannot be slowed, and slowing a target does not stop every attack.\n\nThe protection against killing the target only applies under specific conditions; do not assume this staff can never kill. A two-handed grip gives ×2 physical hit damage, not a stronger slowing spell. Physical weapon perks and the spell's control effect are calculated separately.",
+    "ru": "Применяет замедление как отдельное заклинание, а не через случайное срабатывание оружейного перка. Некоторых врагов замедлить нельзя, и само замедление не останавливает все атаки.\n\nЗащита цели от добивания действует лишь при определённых условиях: считать этот посох всегда несмертельным нельзя. Двуручный хват даёт ×2 к физическому урону удара, не усиливает замедление. Физические перки оружия и эффект контроля рассчитываются отдельно.",
+    "briefEn": "Slow spell; control depends on target",
+    "briefRu": "Заклинание замедления; контроль зависит от цели"
+  },
+  "Staff_Basic_Gen1": {
+    "label": "Staff_Basic_Gen1",
+    "en": "A physical combat staff with no ordinary trigger spell; a Power Gem does not turn it into a fireball or beam staff. Ordinary combat staves do not receive random named weapon perks.\n\nA two-handed grip gives ×2 physical hit damage. If EXO effects are allowed, selected Power at rank 5 adds +50%, giving ×3 before hit zones and target defenses. For physical criticals you can instead choose the Critical EXO; both occupy the arm slot and cannot be selected together.",
+    "ru": "Физический боевой посох без обычного заклинания на курке; камень силы не превращает его в огненный или лучевой. Обычные боевые посохи не получают случайные именованные перки оружия.\n\nДвуручный хват даёт ×2 к физическому урону. Если EXO разрешены, выбранная «Сила» ранга 5 добавляет +50%: вместе ×3 до зоны и защиты цели. Для физических критов вместо неё можно выбрать EXO «Критический удар»; оба занимают слот рук и вместе не выбираются.",
+    "briefEn": "Physical combat staff; two-handed hit ×2",
+    "briefRu": "Боевой посох; физический удар двумя руками ×2"
+  },
+  "Staff_Ice_Gen1": {
+    "label": "Staff_Ice_Gen1",
+    "en": "Cannot freeze ice enemy variants. Other enemies can also resist the control. The spell does not always leave a target at exactly 1 health point; its protection against killing the target depends on whether that enemy supports the control effect.\n\nA two-handed grip gives ×2 physical hit damage, not stronger ice magic. Physical strikes and spells use different calculations, so ordinary weapon damage bonuses do not automatically apply to both.",
+    "ru": "Не замораживает ледяные варианты врагов. Другие противники тоже могут сопротивляться контролю. Заклинание не всегда оставляет цели ровно 1 ед. здоровья; защита от добивания зависит от того, поддаётся ли враг нужному эффекту контроля.\n\nДвуручный хват даёт ×2 к физическому урону удара, не усиливает ледяную магию. Удар и заклинание рассчитываются по-разному, поэтому обычные бонусы урона оружия автоматически на оба не действуют.",
+    "briefEn": "Freeze spell; ice enemies resist it",
+    "briefRu": "Заморозка; ледяные враги не замораживаются"
+  },
+  "Staff_Shockwave_Gen1": {
+    "label": "Staff_Shockwave_Gen1",
+    "en": "Hold the trigger until ready, then release. Each wave costs 1 energy, regardless of how many enemies it hits: hitting 1 enemy or 5 costs the same. Releasing a wave can spend energy even if no valid targets remain.\n\nNot every enemy can be knocked back. A two-handed grip gives ×2 physical staff damage, not wave damage. Damage and displacement are separate effects; stronger physical hits do not make the magical push stronger.",
+    "ru": "Удерживайте курок до готовности, затем отпустите. Каждая волна тратит 1 ед. энергии независимо от числа поражённых врагов: по 1 врагу и по 5 — одинаково. Выпуск может потратить энергию, даже если подходящих целей уже нет.\n\nНе каждого врага можно отбросить. Двуручный хват даёт ×2 к физическому урону посоха, не к урону волны. Урон и отбрасывание — разные эффекты; усиление физических ударов не усиливает магический толчок.",
+    "briefEn": "1 energy per released wave",
+    "briefRu": "1 ед. энергии за выпущенную волну"
+  },
+  "Staff_Push_Gen1": {
+    "label": "Staff_Push_Gen1",
+    "en": "A close-range force effect, not a long-range projectile. An enemy can resist being moved and still take damage; the spell has no general protection against killing its target.\n\nA two-handed grip gives ×2 physical hit damage, not a stronger magical push. Other physical bonuses can multiply with the grip bonus, but the spell has its own target checks and damage calculation. How far an enemy moves does not tell you how much health it lost.",
+    "ru": "Силовое воздействие на близкой дистанции, не дальний снаряд. Враг может устоять на месте, но всё же получить урон; общей защиты цели от добивания у заклинания нет.\n\nДвуручный хват даёт ×2 к физическому урону удара, не к магическому толчку. Другие физические бонусы могут перемножаться с бонусом хвата, но у заклинания свои проверки целей и расчёт урона. По дальности отбрасывания нельзя определить, сколько здоровья потерял враг.",
+    "briefEn": "Short-range force spell; damage and shove differ",
+    "briefRu": "Силовая магия вблизи; урон и толчок различаются"
+  },
+  "Shield_Mythic": {
+    "label": "Mythic Shield",
+    "en": "The thrown shield can return on its own while it remains charged. Force-grabbing it uses a separate return action. Its special hit can benefit from enemy-category bonuses and Knockback Distance, but Absorb still requires a valid block with the shield held.\n\nA second hand does not double physical shield damage. The charged throw, the shield bash and blocking follow different rules; a perk that affects one does not necessarily affect all three.",
+    "ru": "Брошенный щит может возвращаться сам, пока остаётся заряженным. Притягивание — отдельный способ возврата. Особое попадание может получать бонусы по категории врага и «Дальность отбрасывания», но «Поглощение» по-прежнему требует засчитанного блока щитом в руке.\n\nВторая рука не удваивает физический урон щита. Заряженный бросок, таран и блокирование работают по разным правилам; перк для одного действия не обязательно усиливает все три.",
+    "briefEn": "Charged throw can return automatically",
+    "briefRu": "Заряженный бросок может возвращаться автоматически"
+  },
+  "Axe_Mythic": {
+    "label": "Mythic Axe",
+    "en": "A charged throw can make the axe spin after it sticks into a target. The spin has one shared damage budget, not triple damage on every tick. Picking up or holstering the axe stops the spin; recalling it early does not guarantee that all remaining damage is dealt.\n\nA two-handed grip gives ×2 to ordinary physical hit damage, not spin damage. The initial strike and the spinning ability use different calculations.",
+    "ru": "После заряженного броска топор может начать вращаться, воткнувшись в цель. У вращения один общий запас урона, а не тройной урон на каждом тике. Подбор или убирание топора прекращает вращение; раннее притягивание не гарантирует нанесения всего оставшегося урона.\n\nДвуручный хват даёт ×2 к обычному физическому урону удара, не к урону вращения. Первое попадание и вращение рассчитываются по разным правилам.",
+    "briefEn": "Charged spinning throw uses one damage budget",
+    "briefRu": "Заряженное вращение использует один запас урона"
+  },
+  "Sword_Mythic": {
+    "label": "Mythic Sword",
+    "en": "Hold the trigger to charge, then swing to launch a wave. Each wave spends some of the remaining charge, so repeated swings use it up sooner. The wave benefits from Attack Power and criticals, but does not trigger Vampire or gain Stab Damage.\n\nAlthough the wave travels at range, it uses the melee EXO Critical. A critical does not require a headshot. A second hand gives this sword no separate ×2 damage bonus, and physical sword hits follow different rules from the wave.",
+    "ru": "Удерживайте курок для зарядки, затем взмахните мечом, чтобы выпустить волну. Каждая волна расходует часть заряда, поэтому повторные взмахи быстрее его исчерпывают. На волну действуют «Сила атаки» и криты, но она не запускает вампиризм и не получает «Урон колющих ударов».\n\nХотя волна летит на расстояние, для неё используется EXO ближнего боя «Критический удар». Для крита попадание в голову не требуется. Вторая рука не даёт этому мечу отдельного бонуса ×2; физические удары мечом и волна рассчитываются по-разному.",
+    "briefEn": "Charged swings release waves and spend charge",
+    "briefRu": "Заряженные взмахи выпускают волны и тратят заряд"
+  },
+  "Dagger_Mythic": {
+    "label": "Mythic Dagger",
+    "en": "A charged assisted throw can launch two ghost daggers. Both can target the same enemy; two copies do not guarantee two damaging hits. They can benefit from Attack Power and criticals, but do not trigger the physical dagger's Vampire or Poison.\n\nPicking up the dagger too quickly may leave the next throw unable to create ghost copies. A second hand does not double physical dagger damage, and the ghost daggers use their own damage rules.",
+    "ru": "Заряженный бросок с помощью наведения может выпустить два призрачных кинжала. Оба могут выбрать одного врага; две копии не гарантируют два попадания с уроном. На них действуют «Сила атаки» и криты, но они не запускают вампиризм или яд физического кинжала.\n\nЕсли подхватить кинжал слишком быстро, следующий бросок может остаться без призрачных копий. Вторая рука не удваивает физический урон кинжала; призрачные снаряды рассчитываются по своим правилам.",
+    "briefEn": "Charged throw can launch two ghost daggers",
+    "briefRu": "Заряженный бросок может выпустить два призрачных кинжала"
+  },
+  "Spear_Mythic": {
+    "label": "Mythic Spear",
+    "en": "While charged, each trigger press fires three separate projectiles. Release the trigger before firing another trio; holding it down does not fire continuously. The three projectiles do not guarantee three damaging hits.\n\nThey do not receive Throw Damage or Explosions from the physical spear. A two-handed grip gives ×2 physical hit damage, not projectile damage. A thrust, a thrown spear and these special projectiles are different attacks.",
+    "ru": "В заряженном состоянии каждое нажатие курка выпускает три отдельных снаряда. Перед следующей тройкой отпустите курок: удержание не даёт непрерывной стрельбы. Три снаряда не гарантируют три попадания с уроном.\n\nОни не получают «Урон при метании» и «Взрывы» физического копья. Двуручный хват даёт ×2 к физическому урону удара, не к снарядам. Укол, бросок самого копья и эти снаряды — разные атаки.",
+    "briefEn": "Three projectiles per charged trigger press",
+    "briefRu": "Три снаряда за нажатие курка при заряде"
+  },
+  "Bow_Mythic": {
+    "label": "Mythic Bow",
+    "en": "The bow must still be charged when the arrow hits to arm its explosion. The arrow's appearance alone is not enough. An arrow stuck in a target explodes after about 1 s; hitting the scenery can trigger an immediate explosion.\n\nThe explosion has fixed base damage, unaffected by the bow's Attack Power or criticals. The initial arrow hit is calculated separately. Drawing farther increases arrow speed, not damage in direct proportion.",
+    "ru": "Для взрыва стрелы лук должен оставаться заряженным в момент её попадания. Одного особого вида стрелы недостаточно. Воткнувшаяся в цель стрела взрывается примерно через 1 с; попадание в окружение может вызвать взрыв сразу.\n\nУ взрыва фиксированный базовый урон: «Сила атаки» и криты лука его не усиливают. Первое попадание самой стрелы рассчитывается отдельно. Большее натяжение повышает скорость стрелы, а не увеличивает урон в той же пропорции.",
+    "briefEn": "Explosive arrow; bow must remain charged on impact",
+    "briefRu": "Взрывная стрела; при попадании лук должен оставаться заряженным"
+  },
+  "Crossbow_Mythic": {
+    "label": "Mythic Crossbow",
+    "en": "Has built-in capacity for 8 ordinary shots or 5 charged special shots, with different damage calculations. These are shots between manual reloads, not shots that get weaker one by one.\n\nThe first special shot spends the ability's charge, but the loaded bolt type and remaining automatic reloads are tracked separately. The charge indicator is therefore not an ammunition counter. Special bolts do not also apply Slowing.\n\nDirect bolts still bypass Backstab, Precision Shot, Armor Penetration and enemy-category weapon bonuses. A special bolt's direct contact and area are not guaranteed to deal two full hits.",
+    "ru": "Встроенная многозарядность даёт 8 обычных выстрелов или 5 заряженных особых, с разным расчётом урона. Это выстрелы между ручными перезарядками; каждый следующий болт не становится слабее.\n\nПервый особый выстрел расходует заряд способности, но тип подготовленного болта и оставшиеся автоматические перезарядки учитываются отдельно. Поэтому индикатор заряда — не счётчик боеприпасов. Особые болты дополнительно не накладывают «Замедление».\n\nПрямые болты также не получают «Удар в спину», «Меткий выстрел», «Пробивание брони» и оружейные бонусы против категорий врагов. Прямой контакт особого болта и его область не гарантируют два полноценных удара.",
+    "briefEn": "8 normal / 5 special shots; separate damage factors",
+    "briefRu": "8 обычных / 5 особых выстрелов; разные коэффициенты урона"
+  },
+  "Longsword_Mythic": {
+    "label": "Mythic Longsword",
+    "en": "A charged hit creates a line of five geysers. This does not guarantee five hits on each enemy: each geyser must reach a target that can take its damage. The geysers can benefit from Attack Power and criticals, but not Vampire, Stab Damage or Unblockable.\n\nA two-handed grip gives ×2 physical hit damage only; it does not double the geysers. The sword's physical hit and its mythic ability follow separate rules.",
+    "ru": "Заряженное попадание создаёт ряд из пяти гейзеров. Это не гарантирует пять попаданий по каждому врагу: каждый гейзер должен достать цель, способную получить его урон. На гейзеры действуют «Сила атаки» и криты, но не вампиризм, «Урон колющих ударов» или «Неблокируемые удары».\n\nДвуручный хват даёт ×2 только к физическому урону удара; гейзеры он не удваивает. Попадание самим мечом и его мифическая способность работают по отдельным правилам.",
+    "briefEn": "Charged hit creates five geysers",
+    "briefRu": "Заряженное попадание создаёт пять гейзеров"
+  },
+  "Hammer_Mythic": {
+    "label": "Mythic Hammer",
+    "en": "A charged impact spends the charge on an area blast. That blast does not roll Slowing or Area Damage again, although Attack Power and criticals can increase its damage.\n\nA two-handed grip gives ×2 ordinary physical hit damage, not blast damage. Mythic Haste shortens recovery after the charge is spent; it does not reduce the time you must hold the trigger to charge the ability.",
+    "ru": "Заряженное попадание расходует заряд на взрыв по области. Этот взрыв не разыгрывает «Замедление» и «Урон по области» повторно, но «Сила атаки» и криты могут усилить его урон.\n\nДвуручный хват даёт ×2 к обычному физическому урону удара, не к взрыву. «Мифическое ускорение» сокращает восстановление после расходования заряда, а не время удержания курка для зарядки способности.",
+    "briefEn": "Charged blast; two-hand bonus affects physical hits only",
+    "briefRu": "Заряженный взрыв; бонус второй руки только физическим ударам"
+  },
+  "Staff_Fireball_Gen1": {
+    "label": "Fireball Staff",
+    "en": "A normal successful shot costs 0.1 gem energy. An empty gem does not recharge itself. Direct hits on eligible enemies can use EXO Impale or Pullback, but not the weapon's Criticals perk. Those two EXO occupy the same slot and cannot be selected together.\n\nA staff-projectile critical does not require a headshot; the hit-zone multiplier applies separately. A two-handed grip doubles physical staff damage, not fireball damage. Physical weapon bonuses do not automatically apply to spells.",
+    "ru": "Обычный успешный выстрел тратит 0,1 ед. энергии камня. Пустой камень сам не перезаряжается. Прямые попадания по подходящим врагам могут использовать EXO «Пронзание» или «Натяжение», но не оружейные «Критические удары». Эти два EXO занимают одну область; выбрать оба нельзя.\n\nКрит снаряда посоха не требует попадания в голову; множитель зоны применяется отдельно. Двуручный хват удваивает физический урон посоха, не урон огненного шара. Физические бонусы оружия автоматически на заклинания не переносятся.",
+    "briefEn": "0.1 energy per ordinary successful shot",
+    "briefRu": "0,1 ед. энергии за обычный успешный выстрел"
+  },
+  "Bow_Gravelight": {
+    "label": "Gravelight Bow (crypt)",
+    "en": "",
+    "ru": ""
+  },
+  "Hammer_Crypts": {
+    "label": "Crypt Hammer (crypt)",
+    "en": "",
+    "ru": ""
+  },
+  "Staff_Light": {
+    "label": "Light Staff (crypt)",
+    "en": "",
+    "ru": ""
+  },
+  "Staff_Necro": {
+    "label": "Necromancy Staff (crypt)",
+    "en": "",
+    "ru": ""
+  }
+}
