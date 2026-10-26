@@ -29,6 +29,7 @@ namespace DoeQol
         public bool EnemyTraits { get; set; }
         public bool WeaponCounters { get; set; }
         public bool MovementInput { get; set; }
+        public bool DisableControllerVibration { get; set; }
         public float MovementDeadZone { get; set; } = 0.2f;
         public float MovementFullInput { get; set; } = 0.5f;
         public bool ItemInfo { get; set; }
@@ -56,6 +57,7 @@ namespace DoeQol
                 new("settings.enemyTraits", () => EnemyTraits, value => EnemyTraits = value),
                 new("settings.ammo", () => WeaponCounters, value => WeaponCounters = value),
                 new("settings.movement", () => MovementInput, value => MovementInput = value),
+                new("settings.noVibration", () => DisableControllerVibration, value => DisableControllerVibration = value),
                 new("settings.items", () => ItemInfo, value => ItemInfo = value),
                 new("settings.loot", () => LootInfo, value => LootInfo = value),
                 new("settings.exo", () => ExoInfo, value => ExoInfo = value),

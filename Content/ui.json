@@ -8,6 +8,7 @@
   "settings.enemyTraits": { "en": "Enemy traits", "ru": "Свойства врагов" },
   "settings.ammo": { "en": "Weapon charges", "ru": "Заряды оружия" },
   "settings.movement": { "en": "Stick assist", "ru": "Коррекция стика" },
+  "settings.noVibration": { "en": "Disable vibration", "ru": "Без вибрации" },
   "settings.calibrateHeight": { "en": "Calibrate height", "ru": "Калибровка роста" },
   "settings.items": { "en": "Item details", "ru": "Описание предметов" },
   "settings.loot": { "en": "Dungeon loot", "ru": "Добыча подземелий" },

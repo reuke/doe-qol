@@ -5,6 +5,7 @@ using DoeQol.Features.Health;
 using DoeQol.UI;
 using DoeQol.Features.WeaponCounters;
 using DoeQol.Features.MovementInput;
+using DoeQol.Features.ControllerVibration;
 using DoeQol.Features.ItemInfo;
 using DoeQol.Features.ExoInfo;
 using DoeQol.Features.CryptInfo;
@@ -41,6 +42,7 @@ namespace DoeQol
             new FeatureSlot(new HealthFeature()),
             new FeatureSlot(new WeaponCountersFeature()),
             new FeatureSlot(new MovementInputFeature()),
+            new FeatureSlot(new ControllerVibrationFeature()),
             new FeatureSlot(new ItemInfoFeature()),
             new FeatureSlot(new LootInfoFeature()),
             new FeatureSlot(new ExoInfoFeature()),

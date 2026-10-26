@@ -317,9 +317,9 @@ namespace DoeQol.UI
             Group("settings.group.enemies", -290, 115, "settings.enemies", "settings.enemyNames", "settings.enemyTraits");
             Group("settings.group.weapons", -290, -130, "settings.ammo");
             Group("settings.group.info", 290, 300, "settings.items", "settings.exo", "settings.loot", "settings.crypt");
-            Group("settings.group.controls", 290, -5, "settings.movement");
-            Caption("settings.hint.autorun", new Vector2(290, -112), new Vector2(520, 42), 20);
-            Group("settings.group.language", 290, -185, "settings.russian");
+            Group("settings.group.controls", 290, -5, "settings.movement", "settings.noVibration");
+            Caption("settings.hint.autorun", new Vector2(290, -176), new Vector2(520, 42), 20);
+            Group("settings.group.language", 290, -235, "settings.russian");
             AddCalibrationButton();
             Caption("settings.hint.saved", new Vector2(0, -355), new Vector2(1100, 46), 22).alignment = TextAlignmentOptions.Center;
             _root.SetActive(false);
