@@ -20,7 +20,6 @@ namespace DoeQol.Features.Health
             public AvatarNickname Nickname;
             public bool Suppressed, WasHidden, Ready;
             public readonly NativeBarVisibility NativeBar = new();
-            public readonly EnemyPlateAnchor Anchor = new();
 
             public void RestoreName()
             {
@@ -38,7 +37,6 @@ namespace DoeQol.Features.Health
             public void Dispose()
             {
                 Plate.Hide();
-                Anchor.Clear();
                 try { NativeBar.Restore(); }
                 finally { try { RestoreName(); } finally { Plate.Dispose(); } }
             }
@@ -235,7 +233,33 @@ namespace DoeQol.Features.Health
                     }
                     else if (EnemyVisible(tracked.Enemy))
                     {
-                        if (!tracked.Anchor.TryGetPosition(tracked.Enemy, out var position))
+                        var refs = tracked.Enemy.references;
+                        if (refs == null)
+                        { Suspend(tracked); continue; }
+                        var bar = refs.healthBar;
+                        Vector3 position;
+                        if (PanelReadiness.Alive(bar))
+                        {
+                            var target = bar.followTarget;
+                            if (!PanelReadiness.Alive(target))
+                            { Suspend(tracked); continue; }
+                            // Follow native data even while the bar's own LateUpdate is inactive.
+                            position = target.position + Vector3.up * bar.height;
+                        }
+                        else
+                        {
+                            float height = 0.28f;
+                            // Blind has no native bar, but its head anchor needs the configured offset.
+                            // Other enemies retain the usual clearance, regardless of unused bar settings.
+                            if (refs.ID == "Beholder Blind")
+                            {
+                                height = refs.healthBarHeight;
+                                if (!float.IsFinite(height) || height <= 0)
+                                { Suspend(tracked); continue; }
+                            }
+                            position = tracked.Enemy.HeadPos + Vector3.up * height;
+                        }
+                        if (!float.IsFinite(position.x) || !float.IsFinite(position.y) || !float.IsFinite(position.z))
                         { Suspend(tracked); continue; }
                         tracked.Plate.Pose(position, eyes, _settings.Distance);
                     }
