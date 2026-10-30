@@ -63,7 +63,7 @@ namespace DoeQol
         public override void OnUpdate()
         {
             if (_shutdownInvoked) return;
-            ShelfText.Initialize();
+            DynamicLabelText.Initialize();
             // Settings belong to the mod itself and remain available even when every feature is off.
             _settings?.Update();
             foreach (var slot in _features)
@@ -178,7 +178,7 @@ namespace DoeQol
             foreach (var slot in _features) Stop(slot);
             CryptPreview.Stop();
             LootSelection.Stop();
-            ShelfText.Stop();
+            DynamicLabelText.Stop();
             FallbackTextRefresh.Stop();
             NativeTextVisibility.Stop();
         }

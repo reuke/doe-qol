@@ -128,7 +128,8 @@ namespace DoeQol.Features.Localization
         private static void Translate(string __0, ref string __result)
         {
             if (!ModSettings.Current.Russian) return;
-            string translated = TextCatalog.GameTranslation(__0);
+            // Native lookup trims asset keys too; some menu prefabs contain trailing spaces.
+            string translated = TextCatalog.GameTranslation(__0?.Trim());
             if (translated != null) __result = translated;
         }
 
@@ -186,6 +187,30 @@ namespace DoeQol.Features.Localization
 
         private static void RefreshLabels()
         {
+            foreach (var scanner in Object.FindObjectsOfType<DungeonScanner>(true))
+            {
+                if (!scanner || !scanner.isActiveAndEnabled) continue;
+                try
+                {
+                    if (!GameManager.nameGenerator || scanner.dungeonData == null || scanner.missions == null)
+                    { _refreshNeeded = true; continue; }
+                    // Native language handler re-joins saved word IDs and repaints selectors.
+                    // It does not generate seeds, dungeon layouts or send scanner RPCs.
+                    scanner.OnLanguageChanged(LocalizationManager.CurrentLanguage, "");
+                }
+                catch (Exception error) when (Readiness.Retry(error, "Dungeon names language")) { _refreshNeeded = true; }
+            }
+            try
+            {
+                var dungeon = GameManager.CurrentDungeon;
+                if (dungeon != null && dungeon.nameIDs != null && dungeon.nameIDs.Count > 0)
+                {
+                    if (!GameManager.nameGenerator) _refreshNeeded = true;
+                    else dungeon.name = GameManager.nameGenerator.Generate(dungeon.nameIDs, dungeon.sceneName,
+                        dungeon.GetDungeonRealm(), dungeon.gameMode);
+                }
+            }
+            catch (Exception error) when (Readiness.Retry(error, "Current dungeon name language")) { _refreshNeeded = true; }
             // Also refresh unkeyed labels' fonts: native LocalizeText leaves their dynamic
             // contents alone. Owner formatters below then restore the selected context.
             foreach (var label in Object.FindObjectsOfType<LocalizedTextMesh>(true)) RefreshLabel(label);
@@ -200,6 +225,38 @@ namespace DoeQol.Features.Localization
                     if (owner && owner.lastModule != null) owner.updateText = true;
                 }
                 catch (Exception error) when (Readiness.Retry(error, "Wrist description language")) { _refreshNeeded = true; }
+            }
+            foreach (var owner in Object.FindObjectsOfType<InventoryChest>(true))
+            {
+                if (!owner || !owner.isActiveAndEnabled || owner.isPreSceneLoad) continue;
+                try
+                {
+                    if (owner.counts == null || owner.slotButtons == null)
+                    {
+                        if (owner.uiRoot && owner.uiRoot.activeInHierarchy) _refreshNeeded = true;
+                        continue;
+                    }
+                    // Native handler repaints labels, item names, counts and paging only.
+                    // It does not load/save the stash, transfer items or change ownership.
+                    owner.OnLanguageChanged(LocalizationManager.CurrentLanguage, "");
+                }
+                catch (Exception error) when (Readiness.Retry(error, "Inventory chest language")) { _refreshNeeded = true; }
+            }
+            foreach (var owner in Object.FindObjectsOfType<TradingTable>(true))
+            {
+                if (!owner || !owner.isActiveAndEnabled || owner.isPreSceneLoad) continue;
+                try
+                {
+                    if (owner.titleKey == null)
+                    {
+                        if (owner.uiRoot && owner.uiRoot.activeInHierarchy) _refreshNeeded = true;
+                        continue;
+                    }
+                    // Reapply captions and invalidate native presentation. The table itself
+                    // refreshes the current offer/screen without resubmitting any trade.
+                    owner.OnLanguageChanged(LocalizationManager.CurrentLanguage, "");
+                }
+                catch (Exception error) when (Readiness.Retry(error, "Trading table language")) { _refreshNeeded = true; }
             }
             foreach (var owner in Object.FindObjectsOfType<Fabricator>(true))
             {
@@ -243,6 +300,7 @@ namespace DoeQol.Features.Localization
                     var avatar = AvatarPlayer.LocalAvatar;
                     if (!avatar || !avatar.FullBody || owner.availItems == null)
                     { _refreshNeeded = true; continue; }
+                    owner.UpdateSortButtons(owner.selectedItemType);
                     if (!owner.statsText || !owner.statsText.isActiveAndEnabled)
                     {
                         if ((owner.itemStatsPanel && owner.itemStatsPanel.gameObject.activeInHierarchy) || owner.statsCoroutine != null)
