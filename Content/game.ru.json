@@ -1893,6 +1893,7 @@
   "sandbox.ui.swords.shields": "Мечи и щиты",
   "sandbox.ui.time.remaining": "Осталось времени: <color=red>{0}</color>",
   "sandbox.ui.title": "Редактор песочницы",
+  "sandbox.ui.remote.view": "Хост настраивает бой в песочнице",
   "sandbox.ui.traps.only": "Только ловушки",
   "sandbox.ui.traps.pits": "Ловушки и ямы",
   "sandbox.ui.wavelist": "Список волн",
