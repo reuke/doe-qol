@@ -136,8 +136,8 @@
   },
   "1015": {
     "label": "Unburdened",
-    "en": "Ranks 1–5 (without ring amplification):\nNew consumable types (+1 item of each type; earlier ranks still apply):\n1: Large and Small Health Potions\n2: Quad Damage and Invisibility Potions\n3: Haste Potions\n4: Bombs and Ice Potions\n5: Resurrect Potions\nCost of each rank (EXO Points): 2 / 2 / 4 / 4 / 6",
-    "ru": "Ранги 1–5 (без усиления колец):\nНовые типы расходников (+1 предмет каждого типа; предыдущие ранги сохраняются):\n1: Большие и малые зелья здоровья\n2: Зелья четырёхкратного урона и невидимости\n3: Зелья ускорения\n4: Бомбы и ледяные зелья\n5: Зелья воскрешения\nЦена каждого ранга (очки EXO): 2 / 2 / 4 / 4 / 6"
+    "en": "Ranks 1–5 (without ring amplification):\nNew item types (+1 capacity per eligible type; earlier ranks still apply):\n1: Small and Large Health Potions\n2: Power Gems and Haste Potions\n3: Quad Damage and Invisibility Potions\n4: Bombs, Ice Potions and Cluster Bombs\n5: Resurrect and Shield Potions\nCost of each rank (EXO Points): 2 / 2 / 4 / 4 / 6",
+    "ru": "Ранги 1–5 (без усиления колец):\nНовые типы предметов (+1 к вместимости для каждого подходящего типа; прежние ранги сохраняются):\n1: Малые и большие зелья здоровья\n2: Камни силы и зелья ускорения\n3: Зелья четырёхкратного урона и невидимости\n4: Бомбы, ледяные зелья и кассетные бомбы\n5: Зелья воскрешения и щита\nЦена каждого ранга (очки EXO): 2 / 2 / 4 / 4 / 6"
   },
   "1020": {
     "label": "Antifreeze",

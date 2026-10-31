@@ -32,6 +32,8 @@ namespace DoeQol.Features.ItemInfo
                 (int)Prop.Type.Staff or (int)Prop.Type.KineticStaff or (int)Prop.Type.SoulStaff => TextCatalog.Ui("element.staff"),
                 _ => TextCatalog.Ui("element.physical")
             };
+            if (element == 1 && weaponType == (int)Prop.Type.Shield)
+                context += "\n" + TextCatalog.Ui("element.shieldIce");
             return chance + "\n" + effect + "\n" + context;
         }
 

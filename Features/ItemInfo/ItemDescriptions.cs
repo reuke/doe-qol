@@ -64,11 +64,11 @@ namespace DoeQol.Features.ItemInfo
                 perks.Contains(23) || perks.Contains(24) || perks.Contains(25);
             bool physicalArea = type != (int)Prop.Type.Crossbow && (element == 0 ||
                 (type == (int)Prop.Type.Axe || type == (int)Prop.Type.Spear || procs.Hammer) &&
-                (perks.Contains(type == (int)Prop.Type.Axe ? 52 : procs.Hammer ? 62 : 132) || procs.PerkBonus > 0));
+                perks.Contains(type == (int)Prop.Type.Axe ? 52 : procs.Hammer ? 62 : 132));
             string retainedBoltDamage = null, reloadCombo = null;
             if (knownTier && type == (int)Prop.Type.Crossbow && prefab != "Crossbow_Mythic" && perks.Contains(10) && perks.Contains(91))
             {
-                retainedBoltDamage = PerkValues.Percent((1 + (5 + 5 * tier) / 100f) * (1 - 0.075f * (tier + 1)));
+                retainedBoltDamage = PerkValues.Percent((1 + (5 + 5 * tier) / 100f) * Crossbow.CalculateReloadDamageMultiplier(tier + 2));
                 reloadCombo = TextCatalog.Format("info.reloadAttack", 5 + 5 * tier,
                     PerkValues.Number(7.5f * (tier + 1)), retainedBoltDamage);
             }
@@ -79,8 +79,8 @@ namespace DoeQol.Features.ItemInfo
                 if (!knownTier) value = TextCatalog.Ui("element.chanceUnavailable");
                 else if (area && procs.Hammer && procs.Area(true) != procs.Area(false))
                     value = TextCatalog.Format("info.conditionalChance", PerkValues.Percent(procs.Area(true)), PerkValues.Percent(procs.Area(false)));
-                else value = TextCatalog.Format(element == 2 && procs.Dagger && (perks.Contains(72) || perkBonus > 0) ||
-                    area && (perks.Contains(52) || perks.Contains(62) || perks.Contains(132) || perkBonus > 0) ?
+                else value = TextCatalog.Format(element == 2 && procs.Dagger && perks.Contains(72) ||
+                    area && (perks.Contains(52) || perks.Contains(62) || perks.Contains(132)) ?
                         "info.sharedChance" : "info.chanceValue", PerkValues.Percent(area ? procs.Area(false) : procs.ElementChance));
                 if (knownTier && element == 2 && procs.Dagger) value = PerkValues.PoisonValue(procs);
                 if (mythicShot) value += " · " + TextCatalog.Ui("info.normalShots");
@@ -93,9 +93,7 @@ namespace DoeQol.Features.ItemInfo
                 document.Add(TextCatalog.Format("item.element", TextCatalog.Ui("element.name." + element.ToString(CultureInfo.InvariantCulture))),
                     value, body);
             }
-            var checks = new List<int>(perks);
-            checks.AddRange(procs.HiddenChecks());
-            foreach (int id in checks)
+            foreach (int id in perks)
             {
                 var perk = (WeaponFactory.WeaponPerk)id;
                 if (!WeaponModule.perkDisplayNames.ContainsKey(perk) && !WeaponModule.perkOverrideNames.ContainsKey(perk)) continue;
@@ -104,19 +102,6 @@ namespace DoeQol.Features.ItemInfo
                 string note = TextCatalog.Note("weapon-perks", id.ToString(CultureInfo.InvariantCulture));
                 string body = native == null ? "" : TextCatalog.Ui("info.native") + "\n" + native;
                 if (note != null) body += "\n\n" + note;
-                if (!perks.Contains(id))
-                {
-                    body = TextCatalog.Ui("info.ringCheckDetails") + "\n\n" + body;
-                    string conduit = id switch
-                    {
-                        11 => "info.hiddenCriticalConduit",
-                        61 or 81 or 90 => "info.hiddenSlowConduit",
-                        72 when element != 2 => "info.hiddenPoisonConduit",
-                        52 or 62 or 132 when element != 0 => "info.hiddenFireConduit",
-                        _ => null
-                    };
-                    if (conduit != null) body += "\n\n" + TextCatalog.Ui(conduit);
-                }
                 if (mythicShot && (id == 11 || id == 81 || id == 90)) value += " · " + TextCatalog.Ui("info.normalShots");
                 if (prefab == "Bow_Mythic" && (id == 10 || id == 11)) body += "\n\n" + TextCatalog.Ui("info.mythicBowBlast");
                 if (reloadCombo != null && (id == 10 || id == 91)) body += "\n\n" + reloadCombo;
@@ -141,7 +126,7 @@ namespace DoeQol.Features.ItemInfo
                     }
                 }
                 string title = id == 91 ? TextCatalog.Ui("info.reloadName") : WeaponModule.GetPerkDisplayName(perk);
-                document.Add(perks.Contains(id) ? title : TextCatalog.Format("info.ringCheck", title), value, body.Trim());
+                document.Add(title, value, body.Trim());
             }
             string noteKey = TextCatalog.Note("weapons", prefab) != null ? prefab : "type:" + type.ToString(CultureInfo.InvariantCulture);
             string weaponNote = TextCatalog.Note("weapons", noteKey);
