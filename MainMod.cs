@@ -13,7 +13,7 @@ using DoeQol.Features.Localization;
 using DoeQol.Content;
 using UnityEngine;
 
-[assembly: MelonInfo(typeof(DoeQol.MainMod), "DOE-QOL", "0.7.0", "DOE-QOL")]
+[assembly: MelonInfo(typeof(DoeQol.MainMod), "DOE-QOL", "0.8.0", "DOE-QOL")]
 [assembly: MelonGame("Othergate LLC", "Dungeons of Eternity")]
 
 namespace DoeQol
@@ -52,7 +52,7 @@ namespace DoeQol
 
         public override void OnInitializeMelon()
         {
-            LoggerInstance.Msg("DOE-QOL 0.7.0 initialization");
+            LoggerInstance.Msg("DOE-QOL 0.8.0 initialization");
             TextCatalog.Load();
             CryptPreview.Initialize();
             LootSelection.Initialize();
