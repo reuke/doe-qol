@@ -18,7 +18,13 @@ namespace DoeQol.Features.ItemInfo
         {
             var weapon = module?.TryCast<WeaponModule>();
             var ring = module?.TryCast<EquippableModule>();
-            if (weapon == null && ring == null) return null;
+            if (weapon == null && ring == null)
+            {
+                if (module?.GetModuleType() != BaseModule.ModuleType.ResurrectPotion) return null;
+                var potion = new InfoDocument("potion:resurrect", TextCatalog.Ui("info.resurrectPotion"), TextCatalog.Ui("info.potionUse"));
+                potion.Add(TextCatalog.Ui("info.skeletonAlly"), TextCatalog.Ui("info.skeletonRange"), TextCatalog.Ui("info.skeletonWake"));
+                return potion;
+            }
             int tier = weapon != null ? (int)weapon.GetWeaponTier() : (int)ring.GetWeaponTier();
             var perks = new HashSet<int>();
             for (int key = 30; key <= 32; key++)

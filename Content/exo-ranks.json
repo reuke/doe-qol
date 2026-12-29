@@ -71,8 +71,8 @@
   },
   "915": {
     "label": "Resilience",
-    "en": "Ranks 1–5 (without ring amplification):\nLast Chance duration bonus: +10% / +20% / +30% / +40% / +50%\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
-    "ru": "Ранги 1–5 (без усиления колец):\nБонус длительности «Последнего шанса»: +10% / +20% / +30% / +40% / +50%\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
+    "en": "Ranks 1–5 (without ring amplification):\nLast Stand duration bonus  +10% / +20% / +30% / +40% / +50%\nTime when available  11 s / 12 s / 13 s / 14 s / 15 s\nCost of each rank (EXO Points): 1 / 1 / 2 / 2 / 3",
+    "ru": "Ранги 1–5 (без усиления колец):\nБонус длительности «Последнего шанса»: +10% / +20% / +30% / +40% / +50%\nЕсли доступен  11 с / 12 с / 13 с / 14 с / 15 с\nЦена каждого ранга (очки EXO): 1 / 1 / 2 / 2 / 3"
   },
   "920": {
     "label": "Ricochet",
@@ -96,8 +96,8 @@
   },
   "945": {
     "label": "Haste",
-    "en": "Ranks 1–5 (without ring amplification):\nListed speed bonus: +10% / +20% / +30% / +40% / +50%\nActual speed gain without other bonuses: +0% / +8% / +17% / +26% / +35%\nCost of each rank (EXO Points): 2 / 2 / 5 / 5 / 7",
-    "ru": "Ранги 1–5 (без усиления колец):\nЗаявленный бонус скорости: +10% / +20% / +30% / +40% / +50%\nПрирост без других ускорений: +0% / +8% / +17% / +26% / +35%\nЦена каждого ранга (очки EXO): 2 / 2 / 5 / 5 / 7"
+    "en": "Ranks 1–5 (without ring amplification):\nListed speed bonus: +10% / +20% / +30% / +40% / +50%\nForward speed gain without other bonuses: +0% / +0% / +7.25% / +15.5% / +23.75%\nCost of each rank (EXO Points): 2 / 2 / 5 / 5 / 7",
+    "ru": "Ранги 1–5 (без усиления колец):\nЗаявленный бонус скорости: +10% / +20% / +30% / +40% / +50%\nПрирост скорости вперёд без других бонусов: +0% / +0% / +7,25% / +15,5% / +23,75%\nЦена каждого ранга (очки EXO): 2 / 2 / 5 / 5 / 7"
   },
   "950": {
     "label": "Jump",
@@ -141,8 +141,8 @@
   },
   "1020": {
     "label": "Antifreeze",
-    "en": "Ranks 1–5 (without ring amplification):\nFreeze-duration reduction: 10% / 20% / 30% / 40% / 50%\nCost of each rank (EXO Points): 2 / 2 / 4 / 4 / 6",
-    "ru": "Ранги 1–5 (без усиления колец):\nСокращение длительности заморозки: 10% / 20% / 30% / 40% / 50%\nЦена каждого ранга (очки EXO): 2 / 2 / 4 / 4 / 6"
+    "en": "Ranks 1–5 (without ring amplification):\nFreeze-duration reduction: 10% / 20% / 30% / 40% / 50%\nOrdinary freeze  3.6 s / 3.2 s / 2.8 s / 2.4 s / 2 s\nIce prison  6.3 s / 5.6 s / 4.9 s / 4.2 s / 3.5 s\nCost of each rank (EXO Points): 2 / 2 / 4 / 4 / 6",
+    "ru": "Ранги 1–5 (без усиления колец):\nСокращение длительности заморозки: 10% / 20% / 30% / 40% / 50%\nОбычная заморозка  3,6 с / 3,2 с / 2,8 с / 2,4 с / 2 с\nЛедяная тюрьма  6,3 с / 5,6 с / 4,9 с / 4,2 с / 3,5 с\nЦена каждого ранга (очки EXO): 2 / 2 / 4 / 4 / 6"
   },
   "1025": {
     "label": "Sonic Veil",
@@ -151,7 +151,7 @@
   },
   "1030": {
     "label": "Juggernaut",
-    "en": "Ranks 1–5 (without ring amplification):\nListed speed bonus: +0% / +5% / +10% / +15% / +20%\nActual speed gain without other bonuses: +0% / +0% / +0% / +3.5% / +8%\nCost of each rank (EXO Points): 3 / 3 / 6 / 6 / 9",
-    "ru": "Ранги 1–5 (без усиления колец):\nЗаявленный бонус скорости: +0% / +5% / +10% / +15% / +20%\nПрирост без других ускорений: +0% / +0% / +0% / +3,5% / +8%\nЦена каждого ранга (очки EXO): 3 / 3 / 6 / 6 / 9"
+    "en": "Ranks 1–5 (without ring amplification):\nListed speed bonus: +0% / +5% / +10% / +15% / +20%\nForward speed gain without other bonuses: +0% / +0% / +0% / +0% / +0%\nCost of each rank (EXO Points): 3 / 3 / 6 / 6 / 9",
+    "ru": "Ранги 1–5 (без усиления колец):\nЗаявленный бонус скорости: +0% / +5% / +10% / +15% / +20%\nПрирост скорости вперёд без других бонусов: +0% / +0% / +0% / +0% / +0%\nЦена каждого ранга (очки EXO): 3 / 3 / 6 / 6 / 9"
   }
 }

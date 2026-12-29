@@ -173,5 +173,15 @@
     "label": "UndeadFortune",
     "en": "Gives 10-16% chance to plunder gold on hit",
     "ru": "Даёт шанс 10–16% добыть золото при попадании."
+  },
+  "150": {
+    "label": "FlailVampire",
+    "en": "Gives 20-32% chance to heal 25% of player health",
+    "ru": "Даёт шанс 20–32% восстановить 25% здоровья игрока."
+  },
+  "151": {
+    "label": "FlailSlow",
+    "en": "Gives 20-32% chance to slow enemy",
+    "ru": "Даёт шанс 20–32% замедлить врага."
   }
 }

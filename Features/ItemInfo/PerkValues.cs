@@ -37,15 +37,17 @@ namespace DoeQol.Features.ItemInfo
             return chance + "\n" + effect + "\n" + context;
         }
 
+        // Forward movement has a floor at the unmodified input speed.
+        public static float SpeedGain(float multiplier) => Math.Max(0, 0.825f * multiplier - 1) * 100;
+
         public static string RingActual(int id, float value)
         {
             string template = TextCatalog.Note("ui", "perk.ring." + id.ToString(CultureInfo.InvariantCulture));
             if (template == null) return TextCatalog.Ui("item.valueUnavailable");
             // One ring: a second qualifying hand applies 1-(1-s)^2, not 2*s.
             float twoHands = 1 - (1 - value) * (1 - value);
-            // Conditional examples with no other speed modifiers, from max(B, .9*B*rings).
-            float speed = Math.Max(0, 0.9f * (1 + value) - 1) * 100;
-            float speedTwoHands = Math.Max(0, 0.9f * (1 + twoHands) - 1) * 100;
+            float speed = SpeedGain(1 + value);
+            float speedTwoHands = SpeedGain(1 + twoHands);
             return string.Format(CultureInfo.InvariantCulture, template, Number(value), Number(value * 100),
                 Number(twoHands * 100), Number(speed), Number(speedTwoHands));
         }
@@ -57,7 +59,7 @@ namespace DoeQol.Features.ItemInfo
             string percent = Number(value * 100);
             float twoHands = 1 - (1 - value) * (1 - value);
             string second = Number(twoHands * 100);
-            string speed = Number(Math.Max(0, 0.9f * (1 + value) - 1) * 100);
+            string speed = Number(SpeedGain(1 + value));
             return id switch
             {
                 10 => TextCatalog.Format("info.ringCriticalValue", Number(value)),
@@ -76,7 +78,7 @@ namespace DoeQol.Features.ItemInfo
                 71 => TextCatalog.Format("info.killHealValue", Number(value)),
                 72 or 73 or 74 => TextCatalog.Format("info.speedProcValue", speed, Number(id == 72 ? 1.5f : id == 73 ? 1 : 2)),
                 75 => TextCatalog.Format("info.naniteValue", percent),
-                76 => TextCatalog.Format("info.handSpeedValue", speed, Number(Math.Max(0, 0.9f * (1 + twoHands) - 1) * 100)),
+                76 => TextCatalog.Format("info.handSpeedValue", speed, Number(SpeedGain(1 + twoHands))),
                 90 => TextCatalog.Format("info.lootValue", percent),
                 91 => TextCatalog.Format("info.tierChance", Percent(value)),
                 94 or 96 => TextCatalog.Format("info.chanceBonus", Number(value)),
@@ -107,13 +109,14 @@ namespace DoeQol.Features.ItemInfo
                         weaponType == (int)Prop.Type.SoulStaff) ? " · " + TextCatalog.Ui("info.notSpells") : ""),
                 11 => TextCatalog.Format("info.criticalValue", chance, Number(criticalMultiplier)) +
                     (weaponType == (int)Prop.Type.Staff ? " · " + TextCatalog.Ui("info.physicalOnly") : ""),
-                40 or 71 => TextCatalog.Format("info.vampireValue", chance),
+                40 or 71 or 150 => TextCatalog.Format("info.vampireValue", chance),
                 111 => TextCatalog.Format("info.vampireValue", chance) + " · " + TextCatalog.Ui("info.twoHands"),
                 72 => PoisonValue(procs),
                 52 or 62 or 132 => procs.Hammer && (procs.Area(true) != procs.Area(false)) ?
                     TextCatalog.Format("info.conditionalChance", Percent(procs.Area(true)), Percent(procs.Area(false))) :
                     TextCatalog.Format(procs.Element == 0 ? "info.sharedChance" : "info.chanceValue", Percent(procs.Area(false))),
-                61 or 81 or 90 => TextCatalog.Format("info.slowValue", chance),
+                151 when procs.Vampire > 0 => TextCatalog.Format("info.flailSlow", chance, Percent(procs.FlailSlowWithoutHeal)),
+                61 or 81 or 90 or 151 => TextCatalog.Format("info.slowValue", chance),
                 140 => TextCatalog.Format("info.echoValue", chance),
                 141 => TextCatalog.Format("info.fortuneValue", chance),
                 41 => TextCatalog.Ui("info.assistedThrow"),

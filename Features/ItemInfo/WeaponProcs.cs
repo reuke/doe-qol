@@ -16,9 +16,11 @@ namespace DoeQol.Features.ItemInfo
         public bool Projectile => Type == (int)Prop.Type.Bow || Type == (int)Prop.Type.Crossbow;
         public bool Dagger => Type == (int)Prop.Type.Dagger;
         public bool Hammer => Type == (int)Prop.Type.Hammer;
+        public bool Flail => Type == (int)Prop.Type.Flail;
         public float Critical => Roll(11);
         public float ElementCheck => WithBonus(Element >= 0 ? Base : 0, ElementBonus);
-        public float Vampire => Roll(Dagger ? 71 : Type == (int)Prop.Type.Longsword ? 111 : 40);
+        public float Vampire => Roll(Flail ? 150 : Dagger ? 71 : Type == (int)Prop.Type.Longsword ? 111 : 40);
+        public float FlailSlowWithoutHeal => Roll(151);
         public float Poison => (Element == 2 ? ElementCheck : 0) +
             (1 - (Element == 2 ? ElementCheck : 0)) * (1 - Vampire) * Roll(72);
         public bool PoisonConditional => Dagger && Vampire > 0 && Roll(72) > 0;
@@ -55,7 +57,8 @@ namespace DoeQol.Features.ItemInfo
         public float Chance(int id) => id switch
         {
             11 => Critical,
-            40 or 71 or 111 => Vampire,
+            40 or 71 or 111 or 150 => Vampire,
+            151 => (1 - Vampire) * FlailSlowWithoutHeal,
             72 => Poison,
             81 or 90 when Projectile => (1 - Critical) * (1 - ElementCheck) * Roll(id),
             141 => WithBonus(_perks.Contains(141) ? _fortuneBase : 0, PerkBonus),
@@ -75,6 +78,9 @@ namespace DoeQol.Features.ItemInfo
 
         public string Explain(int id)
         {
+            if (Flail && (id == 150 || id == 151) && Vampire > 0 && FlailSlowWithoutHeal > 0)
+                return TextCatalog.Format("info.flailOrder", PerkValues.Percent(Vampire),
+                    PerkValues.Percent(Chance(151)), PerkValues.Percent(FlailSlowWithoutHeal));
             if (Projectile && (id == 11 || id == 81 || id == 90 || id == -1))
                 return TextCatalog.Format("info.projectileOrder", PerkValues.Percent(Critical),
                     PerkValues.Percent(ElementChance));

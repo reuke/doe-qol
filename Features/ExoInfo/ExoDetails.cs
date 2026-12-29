@@ -53,7 +53,7 @@ namespace DoeQol.Features.ExoInfo
         private static string Value(ExosuitModule module, int id, int rank, float nanite, float criticalBonus)
         {
             float value = module.GetMultiplier(rank);
-            float neutral = id == 925 || id == 1000 || id == 1005 || id == 1010 || id == 1015 ? 0 : 1;
+            float neutral = id is 925 or 1000 or 1005 or 1010 or 1015 ? 0 : 1;
             value = Math.Max(neutral * 0.1f, neutral + (value - neutral) * (1 + nanite));
             string bonus = PerkValues.Number((value - 1) * 100);
             string reduction = PerkValues.Number((1 - value) * 100);
@@ -68,11 +68,11 @@ namespace DoeQol.Features.ExoInfo
                 870 or 875 or 880 => TextCatalog.Format("info.damageValue", bonus),
                 890 or 895 or 900 or 905 or 920 or 930 => TextCatalog.Format("info.reduction", reduction),
                 910 => TextCatalog.Format("info.potionHeal", bonus),
-                915 => TextCatalog.Format("info.lastChance", bonus),
+                915 => TextCatalog.Format("info.lastChance", bonus, PerkValues.Number(10 * value)),
                 925 or 1000 => value > 0 ? TextCatalog.Format("info.regeneration", PerkValues.Number(1 / value)) : TextCatalog.Ui("item.valueUnavailable"),
                 940 => TextCatalog.Format("info.slowReduction", reduction),
                 945 or 1030 => TextCatalog.Format(id == 1030 ? "info.juggernaut" : "info.speed",
-                    PerkValues.Number(Math.Max(0, 0.9f * value - 1) * 100), bonus),
+                    PerkValues.Number(PerkValues.SpeedGain(value)), bonus),
                 950 => TextCatalog.Format("info.jump", bonus),
                 955 => TextCatalog.Format("info.airSpeed", bonus),
                 975 => TextCatalog.Format("info.gold", bonus),
@@ -80,7 +80,8 @@ namespace DoeQol.Features.ExoInfo
                 1010 => TextCatalog.Format("info.gemEnergy", 5 + (int)value),
                 1015 or 1005 => TextCatalog.Ui("info.rank." + id.ToString(CultureInfo.InvariantCulture) + "." +
                     Math.Clamp((int)value, 1, 5).ToString(CultureInfo.InvariantCulture)),
-                1020 => TextCatalog.Format("info.freezeReduction", reduction),
+                1020 => TextCatalog.Format("info.freezeReduction", reduction,
+                    PerkValues.Number(4 * value), PerkValues.Number(7 * value)),
                 1025 => TextCatalog.Format("info.batInterval", PerkValues.Number(3 * value)),
                 _ => TextCatalog.Ui("item.valueUnavailable")
             };

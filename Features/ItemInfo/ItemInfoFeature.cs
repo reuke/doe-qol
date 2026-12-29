@@ -49,7 +49,7 @@ namespace DoeQol.Features.ItemInfo
                     var weapon = module?.TryCast<WeaponModule>();
                     var ring = module?.TryCast<EquippableModule>();
                     var vendor = fab.TryCast<WeaponVendor>();
-                    if (weapon == null && ring == null)
+                    if (weapon == null && ring == null && module?.GetModuleType() != BaseModule.ModuleType.ResurrectPotion)
                     {
                         if (_panels.Remove(id, out var old)) old.Dispose();
                         continue;
