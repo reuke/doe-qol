@@ -5,7 +5,7 @@ features: health bars, equipment and perk details, weapon ammo counters and Russ
 
 ## Install or update
 
-Version 0.8.0 targets the Frostbound update on Steam PCVR (build 27518066).
+Version 0.9.0 targets the Frostbound update on Steam PCVR (build 27518066).
 Close the game. Install the .NET 6 x64 runtime if needed. Extract the full ZIP
 next to `DoE.exe`. The loader uses `winhttp.dll`. When upgrading from the
 bundled 0.8.0 release, move its old MelonLoader `version.dll` and `MelonLoader`
