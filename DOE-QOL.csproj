@@ -29,7 +29,7 @@
 
   <Target Name="AddGeneratedIl2CppReferences" BeforeTargets="BeforeResolveReferences">
     <Error Condition="!Exists('$(MelonNet6Dir)\MelonLoader.dll')"
-           Text="MelonLoader libraries not found. Set GameDir to your game installation with MelonLoader 0.7.3 installed." />
+           Text="MelonLoader libraries not found. Set GameDir to your game installation with MelonLoader 0.7.5 installed." />
     <Error Condition="!Exists('$(Il2CppAssembliesDir)\Assembly-CSharp.dll')"
            Text="Generated game references not found. Run the game once with MelonLoader to generate its IL2CPP assemblies." />
     <ItemGroup>

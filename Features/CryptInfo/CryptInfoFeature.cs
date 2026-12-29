@@ -60,8 +60,10 @@ namespace DoeQol.Features.CryptInfo
                             ItemDescriptions.AddRingPreview(document, preview.Secondary);
                     }
                     panel.SourceText = device.infoPanel.ringTypeValue;
-                    panel.VisibleWhen = () => device && device.visible && device.seedReady && !device.cryptInvalid &&
-                        device.generatedDungeon != null && ModSettings.Current.CryptInfo;
+                    int shownSeed = device.generatedDungeon.seed;
+                    panel.VisibleWhen = () => ModSettings.Current.CryptInfo && device && device.visible &&
+                        device.seedReady && !device.cryptInvalid && device.generatedDungeon != null &&
+                        device.generatedDungeon.seed == shownSeed;
                     _seen.Add(id);
                     if (!panel.PlaceBeside(device.infoPanel.transform, null, false)) continue;
                     panel.SetDocument(document);

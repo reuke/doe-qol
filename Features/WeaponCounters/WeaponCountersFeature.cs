@@ -115,8 +115,13 @@ namespace DoeQol.Features.WeaponCounters
         private string Read(Prop prop)
         {
             var staff = prop.TryCast<WeaponStaff>();
-            if (staff && staff.canAttachGems)
+            if (staff)
             {
+                if (staff.mode == WeaponStaff.Mode.Basic) return null;
+                // Cooldown shots consume ammoCount even on staves that accept gems.
+                if (staff.mode == WeaponStaff.Mode.Cooldown)
+                    return Math.Max(0, staff.ammoCount).ToString(System.Globalization.CultureInfo.InvariantCulture);
+                if (!staff.canAttachGems) return null;
                 int? remaining = RemainingUses(staff.gemEnergy, staff.energyUsed);
                 int? full = _fullGemEnergy.TryGetValue(staff.GetInstanceID(), out float energy)
                     ? RemainingUses(energy, staff.energyUsed) : null;

@@ -88,16 +88,15 @@ namespace DoeQol.UI
                 device.currentRunes == null) return false;
             int count = device.currentRunes.Count;
             if (count < 3 || count > 7) return false;
-            int seed = GameManager.GetDungeonSeedFromRunes(
-                device.currentRunes.Cast<Il2CppSystem.Collections.Generic.IList<byte>>());
-            return device.generatedDungeon.seed == seed;
+            // Use the period synchronized with these runes, including on guests.
+            return device.generatedDungeon.seed == device.CurrentCryptSeed();
         }
 
         public static Entry Find(CryptDialingDevice device)
         {
             if (!IsCurrent(device) || !device.infoPanel || !device.infoPanel.ringTypeValue) return null;
             int seed = device.generatedDungeon.seed, count = device.currentRunes.Count;
-            int tier = count == 3 ? seed & 1 : count == 4 ? (seed & 1) | 2 : count - 1;
+            int tier = (int)CryptTier.FromRuneCount(count, seed);
             return Entries.TryGetValue((seed, tier, AvatarPlayer.GetLocalPlayerMetaLevel()), out var entry) &&
                 entry.Name == device.infoPanel.ringTypeValue.text ? entry : null;
         }
