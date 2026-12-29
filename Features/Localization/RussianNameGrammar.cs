@@ -37,7 +37,8 @@ namespace DoeQol.Features.Localization
                 _weapons.settings = _rings.settings = _dungeons.settings = NameDataBase.Settings.Gendered_NeuterPlural;
                 foreach (var styles in new[] { _weapons.swordBase, _weapons.bowBase, _weapons.axeBase,
                     _weapons.daggerBase, _weapons.hammerBase, _weapons.crossbowBase, _weapons.shieldBase,
-                    _weapons.staffBase, _weapons.longSwordBase, _weapons.longAxeBase, _weapons.spearBase })
+                    _weapons.staffBase, _weapons.longSwordBase, _weapons.longAxeBase, _weapons.spearBase,
+                    _weapons.flailBase })
                     foreach (var style in styles) Apply(style.words);
                 foreach (var list in new[] { _rings.attackRingBase, _rings.defenseRingBase,
                     _rings.elementalRingBase, _rings.auraRingBase, _rings.luckyRingBase }) Apply(list.words);
